@@ -16,7 +16,7 @@
             <meta name="viewport" content="width=device-width,
                 initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
             <style>
-                #map_5a1eb3d25559797ff87f00af108285dc {
+                #map_b678b43d8652daee1558e0998269f9a2 {
                     position: relative;
                     width: 100.0vw;
                     height: 100.0vh;
@@ -259,7 +259,7 @@
     
     <script>
 window.addEventListener('load', function () {
-  var mp = map_5a1eb3d25559797ff87f00af108285dc, dots = feature_group_1c45fe391d0ac5ec1f740d1a398e8322;
+  var mp = map_b678b43d8652daee1558e0998269f9a2, dots = feature_group_ba7096361200129cd764365e5934973f;
   function upd() { if (mp.getZoom() >= 7) { if (mp.hasLayer(dots)) mp.removeLayer(dots); } else { if (!mp.hasLayer(dots)) mp.addLayer(dots); } }
   mp.on('zoomend', upd); upd();
 });
@@ -276,22 +276,22 @@ Colour = the model's chance that a <b>reported lightning-caused fire</b> follows
 <div style="margin-top:6px"><div><span style='background:#ffe14d;display:inline-block;width:14px;height:14px;margin-right:6px;border:1px solid #555'></span>under 0.53% (real: about 0.1%)</div><div><span style='background:#ffb000;display:inline-block;width:14px;height:14px;margin-right:6px;border:1px solid #555'></span>0.53 - 1% (real: about 0.7%)</div><div><span style='background:#ff6a00;display:inline-block;width:14px;height:14px;margin-right:6px;border:1px solid #555'></span>1 - 2% (real: about 1.4%)</div><div><span style='background:#e0201b;display:inline-block;width:14px;height:14px;margin-right:6px;border:1px solid #555'></span>2 - 3.7% (real: about 2.9%)</div><div><span style='background:#a00060;display:inline-block;width:14px;height:14px;margin-right:6px;border:1px solid #555'></span>3.7 - 7.4% (real: about 5.5%)</div><div><span style='background:#5a1a8a;display:inline-block;width:14px;height:14px;margin-right:6px;border:1px solid #555'></span>7.4 - 16% (real: about 11%)</div><div><span style='background:#1a0033;display:inline-block;width:14px;height:14px;margin-right:6px;border:1px solid #555'></span>over 16% (real: about 25%)</div></div>
 <details style="margin-top:6px"><summary style="cursor:pointer;font-size:12px"><b>Coverage and known weak spots</b></summary>
 <div style="font-size:12px">Canadian land up to 66&deg;N. Lightning north of 66&deg;N and outside Canada is not scored. Dashed outline = Yukon/NT/Nunavut (less certain; fewer fires to learn from). In 21 years of out-of-sample tests the shown % ran about 1.3-1.5x too high in the North, Saskatchewan, Yukon and Newfoundland, and too low in October. Treat those as rough.</div></details>
-<div style='color:#b00;font-weight:bold;margin-top:4px'>WARNING: short lightning history (0 of 15 days). Probabilities are NOT reliable yet.</div><div style='color:#b00;font-weight:bold;margin-top:4px'>WARNING: vegetation (NDVI) data is 94 days old. Run the monthly refresh.</div>
-<details style='margin-top:6px'><summary style='cursor:pointer'><b>Data health: <span style='color:#b7791f'>CHECK</span></b></summary><table style='font-size:11px;border-collapse:collapse;margin-top:4px'><tr><td style='padding:1px 4px;vertical-align:top'><span style='color:#1a7f37'><b>OK</b></span></td><td style='padding:1px 4px'>Rain (24 h + 7 days)<br><span style='color:#555'>100.0% newest slice 4 h old</span></td></tr><tr><td style='padding:1px 4px;vertical-align:top'><span style='color:#1a7f37'><b>OK</b></span></td><td style='padding:1px 4px'>Temperature, humidity, wind<br><span style='color:#555'>100.0% forecast, not the daily mean used in training</span></td></tr><tr><td style='padding:1px 4px;vertical-align:top'><span style='color:#b7791f'><b>CHECK</b></span></td><td style='padding:1px 4px'>Vegetation (NDVI)<br><span style='color:#555'>99.9% 94 days old</span></td></tr><tr><td style='padding:1px 4px;vertical-align:top'><span style='color:#1a7f37'><b>OK</b></span></td><td style='padding:1px 4px'>Recent fires (50 km, 30 days)<br><span style='color:#555'>100.0% live</span></td></tr><tr><td style='padding:1px 4px;vertical-align:top'><span style='color:#b7791f'><b>CHECK</b></span></td><td style='padding:1px 4px'>Lightning (15-day memory)<br><span style='color:#555'>0.0% 0 of 15 days recorded; newest step 2.1 h old; scale: fixed 0.35</span></td></tr><tr><td style='padding:1px 4px;vertical-align:top'><span style='color:#1a7f37'><b>OK</b></span></td><td style='padding:1px 4px'>Roads, population, terrain<br><span style='color:#555'>100.0% </span></td></tr><tr><td style='padding:1px 4px;vertical-align:top'><span style='color:#b7791f'><b>CHECK</b></span></td><td style='padding:1px 4px'>Model<br><span style='color:#555'> inputs missing/empty: ['cg3_lag0', 'cg3_lag1', 'cg3_lag2', 'cg3_lag3', 'cg3_lag4', 'cg3_lag5', 'cg3_lag6', 'cg3_lag7', 'cg3_lag8', 'cg3_lag9', 'cg3_lag10', 'cg3_lag11', 'cg3_lag12', 'cg3_lag13', 'cg3_lag14']</span></td></tr></table></details>
-<div style="margin-top:6px;font-size:11px;color:#555">Lightning to 2026-12-17 20:20 UTC | weather 2026-12-17T22:00Z<br>
-NDVI composite 2026-09-14 (monthly Colab file) | page built 2026-12-17 22:28 UTC</div>
+<div style='color:#b00;font-weight:bold;margin-top:4px'>WARNING: short lightning history (0 of 15 days). Probabilities are NOT reliable yet.</div><div style='color:#b00;font-weight:bold;margin-top:4px'>WARNING: vegetation (NDVI) data is 95 days old. Run the monthly refresh.</div>
+<details style='margin-top:6px'><summary style='cursor:pointer'><b>Data health: <span style='color:#b7791f'>CHECK</span></b></summary><table style='font-size:11px;border-collapse:collapse;margin-top:4px'><tr><td style='padding:1px 4px;vertical-align:top'><span style='color:#1a7f37'><b>OK</b></span></td><td style='padding:1px 4px'>Rain (24 h + 7 days)<br><span style='color:#555'>100.0% newest slice 6 h old</span></td></tr><tr><td style='padding:1px 4px;vertical-align:top'><span style='color:#1a7f37'><b>OK</b></span></td><td style='padding:1px 4px'>Temperature, humidity, wind<br><span style='color:#555'>100.0% forecast, not the daily mean used in training</span></td></tr><tr><td style='padding:1px 4px;vertical-align:top'><span style='color:#b7791f'><b>CHECK</b></span></td><td style='padding:1px 4px'>Vegetation (NDVI)<br><span style='color:#555'>99.9% 95 days old</span></td></tr><tr><td style='padding:1px 4px;vertical-align:top'><span style='color:#1a7f37'><b>OK</b></span></td><td style='padding:1px 4px'>Recent fires (50 km, 30 days)<br><span style='color:#555'>100.0% live</span></td></tr><tr><td style='padding:1px 4px;vertical-align:top'><span style='color:#b7791f'><b>CHECK</b></span></td><td style='padding:1px 4px'>Lightning (15-day memory)<br><span style='color:#555'>0.0% 0 of 15 days recorded; newest step 5.4 h old; scale: fixed 0.35</span></td></tr><tr><td style='padding:1px 4px;vertical-align:top'><span style='color:#1a7f37'><b>OK</b></span></td><td style='padding:1px 4px'>Roads, population, terrain<br><span style='color:#555'>100.0% </span></td></tr><tr><td style='padding:1px 4px;vertical-align:top'><span style='color:#b7791f'><b>CHECK</b></span></td><td style='padding:1px 4px'>Model<br><span style='color:#555'> inputs missing/empty: ['cg3_lag0', 'cg3_lag1', 'cg3_lag2', 'cg3_lag3', 'cg3_lag4', 'cg3_lag5', 'cg3_lag6', 'cg3_lag7', 'cg3_lag8', 'cg3_lag9', 'cg3_lag10', 'cg3_lag11', 'cg3_lag12', 'cg3_lag13', 'cg3_lag14']</span></td></tr></table></details>
+<div style="margin-top:6px;font-size:11px;color:#555">Lightning to 2026-12-18 00:30 UTC | weather 2026-12-18T05:00Z<br>
+NDVI composite 2026-09-14 (monthly Colab file) | page built 2026-12-18 05:54 UTC</div>
 </details>
 <div style='color:#b00;font-weight:bold;font-size:12px;margin-top:4px'>Short lightning history - probabilities not reliable yet</div>
 </div>
     
-            <div class="folium-map" id="map_5a1eb3d25559797ff87f00af108285dc" ></div>
+            <div class="folium-map" id="map_b678b43d8652daee1558e0998269f9a2" ></div>
         
 </body>
 <script>
     
     
-            var map_5a1eb3d25559797ff87f00af108285dc = L.map(
-                "map_5a1eb3d25559797ff87f00af108285dc",
+            var map_b678b43d8652daee1558e0998269f9a2 = L.map(
+                "map_b678b43d8652daee1558e0998269f9a2",
                 {
                     center: [55.0, -96.0],
                     crs: L.CRS.EPSG3857,
@@ -318,13 +318,13 @@ NDVI composite 2026-09-14 (monthly Colab file) | page built 2026-12-17 22:28 UTC
 
         
     
-            map_5a1eb3d25559797ff87f00af108285dc.fitBounds(
+            map_b678b43d8652daee1558e0998269f9a2.fitBounds(
                 [[41.5, -141.5], [66.5, -52.0]],
                 {}
             );
         
     
-            var tile_layer_4d2b5f81a776a66c6f0f7dff44805d71 = L.tileLayer(
+            var tile_layer_1158a1160cb80bc16e98af40aed3b316 = L.tileLayer(
                 "https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Light_Gray_Base/MapServer/tile/{z}/{y}/{x}",
                 {
   "minZoom": 0,
@@ -341,18 +341,210 @@ NDVI composite 2026-09-14 (monthly Colab file) | page built 2026-12-17 22:28 UTC
             );
         
     
-            tile_layer_4d2b5f81a776a66c6f0f7dff44805d71.addTo(map_5a1eb3d25559797ff87f00af108285dc);
+            tile_layer_1158a1160cb80bc16e98af40aed3b316.addTo(map_b678b43d8652daee1558e0998269f9a2);
         
     
-            var rectangle_9c7e5078e18742ffe0b62a12cfe8055c = L.rectangle(
+            var rectangle_b8f3a6e48b030385c9fe0e1fa141ff1b = L.rectangle(
+                [[51.550000000000004, -128.15], [51.65, -128.04999999999998]],
+                {"bubblingMouseEvents": true, "color": "#a88b00", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ffe14d", "fillOpacity": 0.9, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 0.5}
+            ).addTo(map_b678b43d8652daee1558e0998269f9a2);
+        
+    
+            rectangle_b8f3a6e48b030385c9fe0e1fa141ff1b.bindTooltip(
+                `<div>
+                     <b>0.00%</b> chance a lightning fire follows (next 3 days, in the 3x3 cells around)<br>BC | lat 51.6, lon -128.1<hr style='margin:3px 0'>Lightning (last 24 h): 2 lit pixels, about n/a ground-like flashes (3x3 cells)<br>Rain: 19.6 mm last 24 h, 122.2 mm in the 7 days before; 1 days since rain<br>Temp 4.0 &deg;C | humidity 90% | wind 5.2 m/s (forecast)<br>NDVI 0.68 (composite 2026-09-14) | fires within 50 km, 30 days: 0<br>Model v7 | inputs as of 2026-12-18T00:30Z
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var rectangle_62a2c24a5d3d46349f127770b8a78022 = L.rectangle(
+                [[52.050000000000004, -128.25], [52.15, -128.14999999999998]],
+                {"bubblingMouseEvents": true, "color": "#a88b00", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ffe14d", "fillOpacity": 0.9, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 0.5}
+            ).addTo(map_b678b43d8652daee1558e0998269f9a2);
+        
+    
+            rectangle_62a2c24a5d3d46349f127770b8a78022.bindTooltip(
+                `<div>
+                     <b>0.01%</b> chance a lightning fire follows (next 3 days, in the 3x3 cells around)<br>BC | lat 52.1, lon -128.2<hr style='margin:3px 0'>Lightning (last 24 h): 2 lit pixels, about n/a ground-like flashes (3x3 cells)<br>Rain: 10.6 mm last 24 h, 106.7 mm in the 7 days before; 0 days since rain<br>Temp 3.8 &deg;C | humidity 89% | wind 4.1 m/s (forecast)<br>NDVI 0.64 (composite 2026-09-14) | fires within 50 km, 30 days: 0<br>Model v7 | inputs as of 2026-12-18T00:30Z
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var rectangle_77dc541e406dd972854fe63f42baf3b3 = L.rectangle(
+                [[52.050000000000004, -128.05], [52.15, -127.95]],
+                {"bubblingMouseEvents": true, "color": "#a88b00", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ffe14d", "fillOpacity": 0.9, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 0.5}
+            ).addTo(map_b678b43d8652daee1558e0998269f9a2);
+        
+    
+            rectangle_77dc541e406dd972854fe63f42baf3b3.bindTooltip(
+                `<div>
+                     <b>0.01%</b> chance a lightning fire follows (next 3 days, in the 3x3 cells around)<br>BC | lat 52.1, lon -128.0<hr style='margin:3px 0'>Lightning (last 24 h): 2 lit pixels, about n/a ground-like flashes (3x3 cells)<br>Rain: 13.0 mm last 24 h, 164.5 mm in the 7 days before; 0 days since rain<br>Temp 3.0 &deg;C | humidity 93% | wind 3.7 m/s (forecast)<br>NDVI 0.75 (composite 2026-09-14) | fires within 50 km, 30 days: 0<br>Model v7 | inputs as of 2026-12-18T00:30Z
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var rectangle_25a6fea2947484ea3ee180c104968d6a = L.rectangle(
+                [[52.150000000000006, -128.45000000000002], [52.25, -128.35]],
+                {"bubblingMouseEvents": true, "color": "#a88b00", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ffe14d", "fillOpacity": 0.9, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 0.5}
+            ).addTo(map_b678b43d8652daee1558e0998269f9a2);
+        
+    
+            rectangle_25a6fea2947484ea3ee180c104968d6a.bindTooltip(
+                `<div>
+                     <b>0.00%</b> chance a lightning fire follows (next 3 days, in the 3x3 cells around)<br>BC | lat 52.2, lon -128.4<hr style='margin:3px 0'>Lightning (last 24 h): 2 lit pixels, about n/a ground-like flashes (3x3 cells)<br>Rain: 11.2 mm last 24 h, 114.3 mm in the 7 days before; 0 days since rain<br>Temp 5.2 &deg;C | humidity 83% | wind 7.7 m/s (forecast)<br>NDVI 0.73 (composite 2026-09-14) | fires within 50 km, 30 days: 0<br>Model v7 | inputs as of 2026-12-18T00:30Z
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var rectangle_3f53d22e3d61d1ff81b2e8989ddbfa99 = L.rectangle(
+                [[52.150000000000006, -128.35000000000002], [52.25, -128.25]],
+                {"bubblingMouseEvents": true, "color": "#a88b00", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ffe14d", "fillOpacity": 0.9, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 0.5}
+            ).addTo(map_b678b43d8652daee1558e0998269f9a2);
+        
+    
+            rectangle_3f53d22e3d61d1ff81b2e8989ddbfa99.bindTooltip(
+                `<div>
+                     <b>0.01%</b> chance a lightning fire follows (next 3 days, in the 3x3 cells around)<br>BC | lat 52.2, lon -128.3<hr style='margin:3px 0'>Lightning (last 24 h): 1 lit pixels, about n/a ground-like flashes (3x3 cells)<br>Rain: 11.9 mm last 24 h, 120.9 mm in the 7 days before; 0 days since rain<br>Temp 4.9 &deg;C | humidity 84% | wind 7.1 m/s (forecast)<br>NDVI 0.73 (composite 2026-09-14) | fires within 50 km, 30 days: 0<br>Model v7 | inputs as of 2026-12-18T00:30Z
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var rectangle_4ff93c8dba74eca1fc9591b2d63800a1 = L.rectangle(
+                [[52.150000000000006, -128.05], [52.25, -127.95]],
+                {"bubblingMouseEvents": true, "color": "#a88b00", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ffe14d", "fillOpacity": 0.9, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 0.5}
+            ).addTo(map_b678b43d8652daee1558e0998269f9a2);
+        
+    
+            rectangle_4ff93c8dba74eca1fc9591b2d63800a1.bindTooltip(
+                `<div>
+                     <b>0.01%</b> chance a lightning fire follows (next 3 days, in the 3x3 cells around)<br>BC | lat 52.2, lon -128.0<hr style='margin:3px 0'>Lightning (last 24 h): 3 lit pixels, about n/a ground-like flashes (3x3 cells)<br>Rain: 15.1 mm last 24 h, 181.3 mm in the 7 days before; 0 days since rain<br>Temp 2.1 &deg;C | humidity 96% | wind 3.0 m/s (forecast)<br>NDVI 0.74 (composite 2026-09-14) | fires within 50 km, 30 days: 0<br>Model v7 | inputs as of 2026-12-18T00:30Z
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var rectangle_b9fdbfbd43333fbba8b9a51c0569fd7c = L.rectangle(
+                [[52.150000000000006, -127.85], [52.25, -127.75]],
+                {"bubblingMouseEvents": true, "color": "#a88b00", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ffe14d", "fillOpacity": 0.9, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 0.5}
+            ).addTo(map_b678b43d8652daee1558e0998269f9a2);
+        
+    
+            rectangle_b9fdbfbd43333fbba8b9a51c0569fd7c.bindTooltip(
+                `<div>
+                     <b>0.01%</b> chance a lightning fire follows (next 3 days, in the 3x3 cells around)<br>BC | lat 52.2, lon -127.8<hr style='margin:3px 0'>Lightning (last 24 h): 1 lit pixels, about n/a ground-like flashes (3x3 cells)<br>Rain: 19.7 mm last 24 h, 262.3 mm in the 7 days before; 0 days since rain<br>Temp 4.3 &deg;C | humidity 86% | wind 6.0 m/s (forecast)<br>NDVI 0.77 (composite 2026-09-14) | fires within 50 km, 30 days: 0<br>Model v7 | inputs as of 2026-12-18T00:30Z
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var rectangle_355ce59fa3f56e8e7e996fe96e445aba = L.rectangle(
+                [[52.25, -128.75], [52.349999999999994, -128.64999999999998]],
+                {"bubblingMouseEvents": true, "color": "#a88b00", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ffe14d", "fillOpacity": 0.9, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 0.5}
+            ).addTo(map_b678b43d8652daee1558e0998269f9a2);
+        
+    
+            rectangle_355ce59fa3f56e8e7e996fe96e445aba.bindTooltip(
+                `<div>
+                     <b>0.01%</b> chance a lightning fire follows (next 3 days, in the 3x3 cells around)<br>BC | lat 52.3, lon -128.7<hr style='margin:3px 0'>Lightning (last 24 h): 7 lit pixels, about n/a ground-like flashes (3x3 cells)<br>Rain: 26.3 mm last 24 h, 149.5 mm in the 7 days before; 0 days since rain<br>Temp 6.2 &deg;C | humidity 74% | wind 9.3 m/s (forecast)<br>NDVI 0.78 (composite 2026-09-14) | fires within 50 km, 30 days: 0<br>Model v7 | inputs as of 2026-12-18T00:30Z
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var rectangle_980a096e0295a9e58cdda8b559f54573 = L.rectangle(
+                [[52.25, -128.35000000000002], [52.349999999999994, -128.25]],
+                {"bubblingMouseEvents": true, "color": "#a88b00", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ffe14d", "fillOpacity": 0.9, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 0.5}
+            ).addTo(map_b678b43d8652daee1558e0998269f9a2);
+        
+    
+            rectangle_980a096e0295a9e58cdda8b559f54573.bindTooltip(
+                `<div>
+                     <b>0.00%</b> chance a lightning fire follows (next 3 days, in the 3x3 cells around)<br>BC | lat 52.3, lon -128.3<hr style='margin:3px 0'>Lightning (last 24 h): 2 lit pixels, about n/a ground-like flashes (3x3 cells)<br>Rain: 16.7 mm last 24 h, 136.1 mm in the 7 days before; 0 days since rain<br>Temp 4.4 &deg;C | humidity 87% | wind 5.2 m/s (forecast)<br>NDVI 0.68 (composite 2026-09-14) | fires within 50 km, 30 days: 0<br>Model v7 | inputs as of 2026-12-18T00:30Z
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var rectangle_dbee233453ff1034332108fe87d16db4 = L.rectangle(
+                [[52.25, -128.05], [52.349999999999994, -127.95]],
+                {"bubblingMouseEvents": true, "color": "#a88b00", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ffe14d", "fillOpacity": 0.9, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 0.5}
+            ).addTo(map_b678b43d8652daee1558e0998269f9a2);
+        
+    
+            rectangle_dbee233453ff1034332108fe87d16db4.bindTooltip(
+                `<div>
+                     <b>0.00%</b> chance a lightning fire follows (next 3 days, in the 3x3 cells around)<br>BC | lat 52.3, lon -128.0<hr style='margin:3px 0'>Lightning (last 24 h): 3 lit pixels, about n/a ground-like flashes (3x3 cells)<br>Rain: 20.7 mm last 24 h, 200.1 mm in the 7 days before; 0 days since rain<br>Temp 3.9 &deg;C | humidity 89% | wind 4.8 m/s (forecast)<br>NDVI 0.77 (composite 2026-09-14) | fires within 50 km, 30 days: 0<br>Model v7 | inputs as of 2026-12-18T00:30Z
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var rectangle_ecccf39cf7958627fbc5c98297331982 = L.rectangle(
+                [[52.25, -127.95], [52.349999999999994, -127.85000000000001]],
+                {"bubblingMouseEvents": true, "color": "#a88b00", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ffe14d", "fillOpacity": 0.9, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 0.5}
+            ).addTo(map_b678b43d8652daee1558e0998269f9a2);
+        
+    
+            rectangle_ecccf39cf7958627fbc5c98297331982.bindTooltip(
+                `<div>
+                     <b>0.03%</b> chance a lightning fire follows (next 3 days, in the 3x3 cells around)<br>BC | lat 52.3, lon -127.9<hr style='margin:3px 0'>Lightning (last 24 h): 1 lit pixels, about n/a ground-like flashes (3x3 cells)<br>Rain: 26.4 mm last 24 h, 248.6 mm in the 7 days before; 0 days since rain<br>Temp 0.8 &deg;C | humidity 97% | wind 2.4 m/s (forecast)<br>NDVI 0.74 (composite 2026-09-14) | fires within 50 km, 30 days: 0<br>Model v7 | inputs as of 2026-12-18T00:30Z
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var rectangle_f939ccadc6ec0d7e0bbda2b633cc74c3 = L.rectangle(
+                [[52.25, -127.85], [52.349999999999994, -127.75]],
+                {"bubblingMouseEvents": true, "color": "#a88b00", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ffe14d", "fillOpacity": 0.9, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 0.5}
+            ).addTo(map_b678b43d8652daee1558e0998269f9a2);
+        
+    
+            rectangle_f939ccadc6ec0d7e0bbda2b633cc74c3.bindTooltip(
+                `<div>
+                     <b>0.00%</b> chance a lightning fire follows (next 3 days, in the 3x3 cells around)<br>BC | lat 52.3, lon -127.8<hr style='margin:3px 0'>Lightning (last 24 h): 1 lit pixels, about n/a ground-like flashes (3x3 cells)<br>Rain: 29.7 mm last 24 h, 286.1 mm in the 7 days before; 0 days since rain<br>Temp 2.4 &deg;C | humidity 94% | wind 4.4 m/s (forecast)<br>NDVI 0.74 (composite 2026-09-14) | fires within 50 km, 30 days: 0<br>Model v7 | inputs as of 2026-12-18T00:30Z
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var rectangle_9bf112a776f50ba2410803f8bf85bcf0 = L.rectangle(
                 [[52.35, -131.55], [52.449999999999996, -131.45]],
                 {"bubblingMouseEvents": true, "color": "#a88b00", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ffe14d", "fillOpacity": 0.9, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 0.5}
-            ).addTo(map_5a1eb3d25559797ff87f00af108285dc);
+            ).addTo(map_b678b43d8652daee1558e0998269f9a2);
         
     
-            rectangle_9c7e5078e18742ffe0b62a12cfe8055c.bindTooltip(
+            rectangle_9bf112a776f50ba2410803f8bf85bcf0.bindTooltip(
                 `<div>
-                     <b>0.02%</b> chance a lightning fire follows (next 3 days, in the 3x3 cells around)<br>BC | lat 52.4, lon -131.5<hr style='margin:3px 0'>Lightning (last 24 h): 2 lit pixels, about n/a ground-like flashes (3x3 cells)<br>Rain: 23.0 mm last 24 h, 104.3 mm in the 7 days before; 0 days since rain<br>Temp 4.3 &deg;C | humidity 86% | wind 8.1 m/s (forecast)<br>NDVI 0.82 (composite 2026-09-14) | fires within 50 km, 30 days: 0<br>Model v7 | inputs as of 2026-12-17T20:20Z
+                     <b>0.02%</b> chance a lightning fire follows (next 3 days, in the 3x3 cells around)<br>BC | lat 52.4, lon -131.5<hr style='margin:3px 0'>Lightning (last 24 h): 2 lit pixels, about n/a ground-like flashes (3x3 cells)<br>Rain: 25.5 mm last 24 h, 99.4 mm in the 7 days before; 0 days since rain<br>Temp 2.8 &deg;C | humidity 89% | wind 7.5 m/s (forecast)<br>NDVI 0.82 (composite 2026-09-14) | fires within 50 km, 30 days: 0<br>Model v7 | inputs as of 2026-12-18T00:30Z
                  </div>`,
                 {
   "sticky": true,
@@ -360,15 +552,127 @@ NDVI composite 2026-09-14 (monthly Colab file) | page built 2026-12-17 22:28 UTC
             );
         
     
-            var rectangle_81a50f329848ab24606217528984a6de = L.rectangle(
+            var rectangle_b8b127e4349ced72705db82788935cd6 = L.rectangle(
+                [[52.35, -128.75], [52.449999999999996, -128.64999999999998]],
+                {"bubblingMouseEvents": true, "color": "#a88b00", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ffe14d", "fillOpacity": 0.9, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 0.5}
+            ).addTo(map_b678b43d8652daee1558e0998269f9a2);
+        
+    
+            rectangle_b8b127e4349ced72705db82788935cd6.bindTooltip(
+                `<div>
+                     <b>0.00%</b> chance a lightning fire follows (next 3 days, in the 3x3 cells around)<br>BC | lat 52.4, lon -128.7<hr style='margin:3px 0'>Lightning (last 24 h): 4 lit pixels, about n/a ground-like flashes (3x3 cells)<br>Rain: 32.9 mm last 24 h, 158.8 mm in the 7 days before; 0 days since rain<br>Temp 3.9 &deg;C | humidity 88% | wind 3.8 m/s (forecast)<br>NDVI 0.75 (composite 2026-09-14) | fires within 50 km, 30 days: 0<br>Model v7 | inputs as of 2026-12-18T00:30Z
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var rectangle_4c6b9319867262781225e0ca3e208f66 = L.rectangle(
+                [[52.35, -128.45000000000002], [52.449999999999996, -128.35]],
+                {"bubblingMouseEvents": true, "color": "#a88b00", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ffe14d", "fillOpacity": 0.9, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 0.5}
+            ).addTo(map_b678b43d8652daee1558e0998269f9a2);
+        
+    
+            rectangle_4c6b9319867262781225e0ca3e208f66.bindTooltip(
+                `<div>
+                     <b>0.00%</b> chance a lightning fire follows (next 3 days, in the 3x3 cells around)<br>BC | lat 52.4, lon -128.4<hr style='margin:3px 0'>Lightning (last 24 h): 4 lit pixels, about n/a ground-like flashes (3x3 cells)<br>Rain: 22.8 mm last 24 h, 146.7 mm in the 7 days before; 0 days since rain<br>Temp 3.3 &deg;C | humidity 92% | wind 4.1 m/s (forecast)<br>NDVI 0.75 (composite 2026-09-14) | fires within 50 km, 30 days: 0<br>Model v7 | inputs as of 2026-12-18T00:30Z
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var rectangle_2c0f658fc1729886058ce112658c6167 = L.rectangle(
+                [[52.35, -128.35000000000002], [52.449999999999996, -128.25]],
+                {"bubblingMouseEvents": true, "color": "#a88b00", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ffe14d", "fillOpacity": 0.9, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 0.5}
+            ).addTo(map_b678b43d8652daee1558e0998269f9a2);
+        
+    
+            rectangle_2c0f658fc1729886058ce112658c6167.bindTooltip(
+                `<div>
+                     <b>0.00%</b> chance a lightning fire follows (next 3 days, in the 3x3 cells around)<br>BC | lat 52.4, lon -128.3<hr style='margin:3px 0'>Lightning (last 24 h): 2 lit pixels, about n/a ground-like flashes (3x3 cells)<br>Rain: 24.4 mm last 24 h, 161.1 mm in the 7 days before; 0 days since rain<br>Temp 4.0 &deg;C | humidity 88% | wind 5.4 m/s (forecast)<br>NDVI 0.75 (composite 2026-09-14) | fires within 50 km, 30 days: 0<br>Model v7 | inputs as of 2026-12-18T00:30Z
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var rectangle_0a8ddaba83b2b28fd510aa79bc1481c8 = L.rectangle(
+                [[52.35, -128.05], [52.449999999999996, -127.95]],
+                {"bubblingMouseEvents": true, "color": "#a88b00", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ffe14d", "fillOpacity": 0.9, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 0.5}
+            ).addTo(map_b678b43d8652daee1558e0998269f9a2);
+        
+    
+            rectangle_0a8ddaba83b2b28fd510aa79bc1481c8.bindTooltip(
+                `<div>
+                     <b>0.01%</b> chance a lightning fire follows (next 3 days, in the 3x3 cells around)<br>BC | lat 52.4, lon -128.0<hr style='margin:3px 0'>Lightning (last 24 h): 1 lit pixels, about n/a ground-like flashes (3x3 cells)<br>Rain: 31.8 mm last 24 h, 250.9 mm in the 7 days before; 0 days since rain<br>Temp 1.1 &deg;C | humidity 97% | wind 2.4 m/s (forecast)<br>NDVI 0.77 (composite 2026-09-14) | fires within 50 km, 30 days: 0<br>Model v7 | inputs as of 2026-12-18T00:30Z
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var rectangle_280c7de624b0c82cd1ef256ae7cfe185 = L.rectangle(
+                [[52.35, -127.95], [52.449999999999996, -127.85000000000001]],
+                {"bubblingMouseEvents": true, "color": "#a88b00", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ffe14d", "fillOpacity": 0.9, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 0.5}
+            ).addTo(map_b678b43d8652daee1558e0998269f9a2);
+        
+    
+            rectangle_280c7de624b0c82cd1ef256ae7cfe185.bindTooltip(
+                `<div>
+                     <b>0.00%</b> chance a lightning fire follows (next 3 days, in the 3x3 cells around)<br>BC | lat 52.4, lon -127.9<hr style='margin:3px 0'>Lightning (last 24 h): 1 lit pixels, about n/a ground-like flashes (3x3 cells)<br>Rain: 36.6 mm last 24 h, 299.4 mm in the 7 days before; 0 days since rain<br>Temp 1.9 &deg;C | humidity 94% | wind 3.3 m/s (forecast)<br>NDVI 0.77 (composite 2026-09-14) | fires within 50 km, 30 days: 0<br>Model v7 | inputs as of 2026-12-18T00:30Z
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var rectangle_686cd334661658bc5ed8c6e90e0df4cc = L.rectangle(
+                [[52.35, -127.85], [52.449999999999996, -127.75]],
+                {"bubblingMouseEvents": true, "color": "#a88b00", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ffe14d", "fillOpacity": 0.9, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 0.5}
+            ).addTo(map_b678b43d8652daee1558e0998269f9a2);
+        
+    
+            rectangle_686cd334661658bc5ed8c6e90e0df4cc.bindTooltip(
+                `<div>
+                     <b>0.01%</b> chance a lightning fire follows (next 3 days, in the 3x3 cells around)<br>BC | lat 52.4, lon -127.8<hr style='margin:3px 0'>Lightning (last 24 h): 1 lit pixels, about n/a ground-like flashes (3x3 cells)<br>Rain: 36.6 mm last 24 h, 299.4 mm in the 7 days before; 0 days since rain<br>Temp 0.1 &deg;C | humidity 98% | wind 1.9 m/s (forecast)<br>NDVI 0.79 (composite 2026-09-14) | fires within 50 km, 30 days: 0<br>Model v7 | inputs as of 2026-12-18T00:30Z
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var rectangle_b8d29f36dc6fc591900440caadcdb396 = L.rectangle(
+                [[52.45, -131.75], [52.55, -131.64999999999998]],
+                {"bubblingMouseEvents": true, "color": "#a88b00", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ffe14d", "fillOpacity": 0.9, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 0.5}
+            ).addTo(map_b678b43d8652daee1558e0998269f9a2);
+        
+    
+            rectangle_b8d29f36dc6fc591900440caadcdb396.bindTooltip(
+                `<div>
+                     <b>0.03%</b> chance a lightning fire follows (next 3 days, in the 3x3 cells around)<br>BC | lat 52.5, lon -131.7<hr style='margin:3px 0'>Lightning (last 24 h): 4 lit pixels, about n/a ground-like flashes (3x3 cells)<br>Rain: 32.9 mm last 24 h, 103.8 mm in the 7 days before; 0 days since rain<br>Temp 1.6 &deg;C | humidity 87% | wind 6.4 m/s (forecast)<br>NDVI 0.82 (composite 2026-09-14) | fires within 50 km, 30 days: 0<br>Model v7 | inputs as of 2026-12-18T00:30Z
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var rectangle_e9b90dc5b308e8309592ef1b3d5a66ae = L.rectangle(
                 [[52.45, -131.65], [52.55, -131.54999999999998]],
                 {"bubblingMouseEvents": true, "color": "#a88b00", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ffe14d", "fillOpacity": 0.9, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 0.5}
-            ).addTo(map_5a1eb3d25559797ff87f00af108285dc);
+            ).addTo(map_b678b43d8652daee1558e0998269f9a2);
         
     
-            rectangle_81a50f329848ab24606217528984a6de.bindTooltip(
+            rectangle_e9b90dc5b308e8309592ef1b3d5a66ae.bindTooltip(
                 `<div>
-                     <b>0.00%</b> chance a lightning fire follows (next 3 days, in the 3x3 cells around)<br>BC | lat 52.5, lon -131.6<hr style='margin:3px 0'>Lightning (last 24 h): 2 lit pixels, about n/a ground-like flashes (3x3 cells)<br>Rain: 29.3 mm last 24 h, 110.1 mm in the 7 days before; 0 days since rain<br>Temp 3.2 &deg;C | humidity 91% | wind 6.2 m/s (forecast)<br>NDVI 0.83 (composite 2026-09-14) | fires within 50 km, 30 days: 0<br>Model v7 | inputs as of 2026-12-17T20:20Z
+                     <b>0.01%</b> chance a lightning fire follows (next 3 days, in the 3x3 cells around)<br>BC | lat 52.5, lon -131.6<hr style='margin:3px 0'>Lightning (last 24 h): 2 lit pixels, about n/a ground-like flashes (3x3 cells)<br>Rain: 32.9 mm last 24 h, 103.8 mm in the 7 days before; 0 days since rain<br>Temp 2.5 &deg;C | humidity 85% | wind 5.8 m/s (forecast)<br>NDVI 0.83 (composite 2026-09-14) | fires within 50 km, 30 days: 0<br>Model v7 | inputs as of 2026-12-18T00:30Z
                  </div>`,
                 {
   "sticky": true,
@@ -376,15 +680,15 @@ NDVI composite 2026-09-14 (monthly Colab file) | page built 2026-12-17 22:28 UTC
             );
         
     
-            var rectangle_a24bc349e1fc45f8aa59fefd9a84d3a9 = L.rectangle(
+            var rectangle_22efe6e5f36ef5c68c09037bf09a9fb3 = L.rectangle(
                 [[52.45, -131.55], [52.55, -131.45]],
                 {"bubblingMouseEvents": true, "color": "#a88b00", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ffe14d", "fillOpacity": 0.9, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 0.5}
-            ).addTo(map_5a1eb3d25559797ff87f00af108285dc);
+            ).addTo(map_b678b43d8652daee1558e0998269f9a2);
         
     
-            rectangle_a24bc349e1fc45f8aa59fefd9a84d3a9.bindTooltip(
+            rectangle_22efe6e5f36ef5c68c09037bf09a9fb3.bindTooltip(
                 `<div>
-                     <b>0.01%</b> chance a lightning fire follows (next 3 days, in the 3x3 cells around)<br>BC | lat 52.5, lon -131.5<hr style='margin:3px 0'>Lightning (last 24 h): 2 lit pixels, about n/a ground-like flashes (3x3 cells)<br>Rain: 18.8 mm last 24 h, 73.1 mm in the 7 days before; 0 days since rain<br>Temp 5.6 &deg;C | humidity 81% | wind 8.7 m/s (forecast)<br>NDVI 0.83 (composite 2026-09-14) | fires within 50 km, 30 days: 0<br>Model v7 | inputs as of 2026-12-17T20:20Z
+                     <b>0.01%</b> chance a lightning fire follows (next 3 days, in the 3x3 cells around)<br>BC | lat 52.5, lon -131.5<hr style='margin:3px 0'>Lightning (last 24 h): 2 lit pixels, about n/a ground-like flashes (3x3 cells)<br>Rain: 20.3 mm last 24 h, 68.3 mm in the 7 days before; 0 days since rain<br>Temp 4.7 &deg;C | humidity 79% | wind 7.8 m/s (forecast)<br>NDVI 0.83 (composite 2026-09-14) | fires within 50 km, 30 days: 0<br>Model v7 | inputs as of 2026-12-18T00:30Z
                  </div>`,
                 {
   "sticky": true,
@@ -392,15 +696,127 @@ NDVI composite 2026-09-14 (monthly Colab file) | page built 2026-12-17 22:28 UTC
             );
         
     
-            var rectangle_ead91fc8ece4d9355b86acb0cd21e890 = L.rectangle(
+            var rectangle_7e80a27d5e9e27c9b6c6a36d5de62260 = L.rectangle(
+                [[52.45, -128.65], [52.55, -128.54999999999998]],
+                {"bubblingMouseEvents": true, "color": "#a88b00", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ffe14d", "fillOpacity": 0.9, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 0.5}
+            ).addTo(map_b678b43d8652daee1558e0998269f9a2);
+        
+    
+            rectangle_7e80a27d5e9e27c9b6c6a36d5de62260.bindTooltip(
+                `<div>
+                     <b>0.00%</b> chance a lightning fire follows (next 3 days, in the 3x3 cells around)<br>BC | lat 52.5, lon -128.6<hr style='margin:3px 0'>Lightning (last 24 h): 5 lit pixels, about n/a ground-like flashes (3x3 cells)<br>Rain: 35.2 mm last 24 h, 156.6 mm in the 7 days before; 0 days since rain<br>Temp 2.5 &deg;C | humidity 94% | wind 2.6 m/s (forecast)<br>NDVI 0.75 (composite 2026-09-14) | fires within 50 km, 30 days: 0<br>Model v7 | inputs as of 2026-12-18T00:30Z
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var rectangle_73d4384e474183dda32585797c81581a = L.rectangle(
+                [[52.45, -128.55], [52.55, -128.45]],
+                {"bubblingMouseEvents": true, "color": "#a88b00", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ffe14d", "fillOpacity": 0.9, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 0.5}
+            ).addTo(map_b678b43d8652daee1558e0998269f9a2);
+        
+    
+            rectangle_73d4384e474183dda32585797c81581a.bindTooltip(
+                `<div>
+                     <b>0.03%</b> chance a lightning fire follows (next 3 days, in the 3x3 cells around)<br>BC | lat 52.5, lon -128.5<hr style='margin:3px 0'>Lightning (last 24 h): 6 lit pixels, about n/a ground-like flashes (3x3 cells)<br>Rain: 33.9 mm last 24 h, 154.5 mm in the 7 days before; 0 days since rain<br>Temp 4.0 &deg;C | humidity 85% | wind 3.5 m/s (forecast)<br>NDVI 0.78 (composite 2026-09-14) | fires within 50 km, 30 days: 0<br>Model v7 | inputs as of 2026-12-18T00:30Z
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var rectangle_c3f4fa65d1304a4cdeeb6feb289bd27f = L.rectangle(
+                [[52.45, -128.45000000000002], [52.55, -128.35]],
+                {"bubblingMouseEvents": true, "color": "#a88b00", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ffe14d", "fillOpacity": 0.9, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 0.5}
+            ).addTo(map_b678b43d8652daee1558e0998269f9a2);
+        
+    
+            rectangle_c3f4fa65d1304a4cdeeb6feb289bd27f.bindTooltip(
+                `<div>
+                     <b>0.03%</b> chance a lightning fire follows (next 3 days, in the 3x3 cells around)<br>BC | lat 52.5, lon -128.4<hr style='margin:3px 0'>Lightning (last 24 h): 4 lit pixels, about n/a ground-like flashes (3x3 cells)<br>Rain: 28.0 mm last 24 h, 151.2 mm in the 7 days before; 0 days since rain<br>Temp 4.2 &deg;C | humidity 86% | wind 3.8 m/s (forecast)<br>NDVI 0.78 (composite 2026-09-14) | fires within 50 km, 30 days: 0<br>Model v7 | inputs as of 2026-12-18T00:30Z
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var rectangle_24cdcfd83b51041806fbca3859206f0f = L.rectangle(
+                [[52.45, -128.35000000000002], [52.55, -128.25]],
+                {"bubblingMouseEvents": true, "color": "#a88b00", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ffe14d", "fillOpacity": 0.9, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 0.5}
+            ).addTo(map_b678b43d8652daee1558e0998269f9a2);
+        
+    
+            rectangle_24cdcfd83b51041806fbca3859206f0f.bindTooltip(
+                `<div>
+                     <b>0.00%</b> chance a lightning fire follows (next 3 days, in the 3x3 cells around)<br>BC | lat 52.5, lon -128.3<hr style='margin:3px 0'>Lightning (last 24 h): 2 lit pixels, about n/a ground-like flashes (3x3 cells)<br>Rain: 27.9 mm last 24 h, 157.2 mm in the 7 days before; 0 days since rain<br>Temp 3.6 &deg;C | humidity 89% | wind 3.3 m/s (forecast)<br>NDVI 0.77 (composite 2026-09-14) | fires within 50 km, 30 days: 0<br>Model v7 | inputs as of 2026-12-18T00:30Z
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var rectangle_3c5e1c382e4b9921ce6a1911df856d02 = L.rectangle(
+                [[52.550000000000004, -131.95000000000002], [52.65, -131.85]],
+                {"bubblingMouseEvents": true, "color": "#a88b00", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ffe14d", "fillOpacity": 0.9, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 0.5}
+            ).addTo(map_b678b43d8652daee1558e0998269f9a2);
+        
+    
+            rectangle_3c5e1c382e4b9921ce6a1911df856d02.bindTooltip(
+                `<div>
+                     <b>0.04%</b> chance a lightning fire follows (next 3 days, in the 3x3 cells around)<br>BC | lat 52.6, lon -131.9<hr style='margin:3px 0'>Lightning (last 24 h): 4 lit pixels, about n/a ground-like flashes (3x3 cells)<br>Rain: 51.2 mm last 24 h, 147.3 mm in the 7 days before; 0 days since rain<br>Temp 5.4 &deg;C | humidity 74% | wind 11.2 m/s (forecast)<br>NDVI 0.79 (composite 2026-09-14) | fires within 50 km, 30 days: 0<br>Model v7 | inputs as of 2026-12-18T00:30Z
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var rectangle_02a130a42727b6b56a99eb769d31b7cb = L.rectangle(
+                [[52.550000000000004, -131.85000000000002], [52.65, -131.75]],
+                {"bubblingMouseEvents": true, "color": "#a88b00", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ffe14d", "fillOpacity": 0.9, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 0.5}
+            ).addTo(map_b678b43d8652daee1558e0998269f9a2);
+        
+    
+            rectangle_02a130a42727b6b56a99eb769d31b7cb.bindTooltip(
+                `<div>
+                     <b>0.03%</b> chance a lightning fire follows (next 3 days, in the 3x3 cells around)<br>BC | lat 52.6, lon -131.8<hr style='margin:3px 0'>Lightning (last 24 h): 4 lit pixels, about n/a ground-like flashes (3x3 cells)<br>Rain: 50.4 mm last 24 h, 148.7 mm in the 7 days before; 0 days since rain<br>Temp 1.1 &deg;C | humidity 88% | wind 5.8 m/s (forecast)<br>NDVI 0.79 (composite 2026-09-14) | fires within 50 km, 30 days: 0<br>Model v7 | inputs as of 2026-12-18T00:30Z
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var rectangle_8eeef3c6b0e62c53fc1e02ac468e6542 = L.rectangle(
+                [[52.550000000000004, -131.75], [52.65, -131.64999999999998]],
+                {"bubblingMouseEvents": true, "color": "#a88b00", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ffe14d", "fillOpacity": 0.9, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 0.5}
+            ).addTo(map_b678b43d8652daee1558e0998269f9a2);
+        
+    
+            rectangle_8eeef3c6b0e62c53fc1e02ac468e6542.bindTooltip(
+                `<div>
+                     <b>0.03%</b> chance a lightning fire follows (next 3 days, in the 3x3 cells around)<br>BC | lat 52.6, lon -131.7<hr style='margin:3px 0'>Lightning (last 24 h): 2 lit pixels, about n/a ground-like flashes (3x3 cells)<br>Rain: 38.3 mm last 24 h, 112.6 mm in the 7 days before; 0 days since rain<br>Temp 2.1 &deg;C | humidity 83% | wind 4.7 m/s (forecast)<br>NDVI 0.82 (composite 2026-09-14) | fires within 50 km, 30 days: 0<br>Model v7 | inputs as of 2026-12-18T00:30Z
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var rectangle_a1b002827df7debc05afc776c0b49a7d = L.rectangle(
                 [[52.550000000000004, -131.65], [52.65, -131.54999999999998]],
                 {"bubblingMouseEvents": true, "color": "#a88b00", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ffe14d", "fillOpacity": 0.9, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 0.5}
-            ).addTo(map_5a1eb3d25559797ff87f00af108285dc);
+            ).addTo(map_b678b43d8652daee1558e0998269f9a2);
         
     
-            rectangle_ead91fc8ece4d9355b86acb0cd21e890.bindTooltip(
+            rectangle_a1b002827df7debc05afc776c0b49a7d.bindTooltip(
                 `<div>
-                     <b>0.05%</b> chance a lightning fire follows (next 3 days, in the 3x3 cells around)<br>BC | lat 52.6, lon -131.6<hr style='margin:3px 0'>Lightning (last 24 h): 2 lit pixels, about n/a ground-like flashes (3x3 cells)<br>Rain: 20.3 mm last 24 h, 73.6 mm in the 7 days before; 0 days since rain<br>Temp 5.9 &deg;C | humidity 79% | wind 8.5 m/s (forecast)<br>NDVI 0.82 (composite 2026-09-14) | fires within 50 km, 30 days: 0<br>Model v7 | inputs as of 2026-12-17T20:20Z
+                     <b>0.07%</b> chance a lightning fire follows (next 3 days, in the 3x3 cells around)<br>BC | lat 52.6, lon -131.6<hr style='margin:3px 0'>Lightning (last 24 h): 2 lit pixels, about n/a ground-like flashes (3x3 cells)<br>Rain: 21.6 mm last 24 h, 68.7 mm in the 7 days before; 0 days since rain<br>Temp 5.6 &deg;C | humidity 72% | wind 7.6 m/s (forecast)<br>NDVI 0.82 (composite 2026-09-14) | fires within 50 km, 30 days: 0<br>Model v7 | inputs as of 2026-12-18T00:30Z
                  </div>`,
                 {
   "sticky": true,
@@ -408,21 +824,645 @@ NDVI composite 2026-09-14 (monthly Colab file) | page built 2026-12-17 22:28 UTC
             );
         
     
-            var feature_group_1c45fe391d0ac5ec1f740d1a398e8322 = L.featureGroup(
+            var rectangle_8f8697b51da9b3ea7a9c6a75ec859ef6 = L.rectangle(
+                [[52.650000000000006, -128.95000000000002], [52.75, -128.85]],
+                {"bubblingMouseEvents": true, "color": "#a88b00", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ffe14d", "fillOpacity": 0.9, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 0.5}
+            ).addTo(map_b678b43d8652daee1558e0998269f9a2);
+        
+    
+            rectangle_8f8697b51da9b3ea7a9c6a75ec859ef6.bindTooltip(
+                `<div>
+                     <b>0.00%</b> chance a lightning fire follows (next 3 days, in the 3x3 cells around)<br>BC | lat 52.7, lon -128.9<hr style='margin:3px 0'>Lightning (last 24 h): 4 lit pixels, about n/a ground-like flashes (3x3 cells)<br>Rain: 62.4 mm last 24 h, 189.6 mm in the 7 days before; 0 days since rain<br>Temp 1.5 &deg;C | humidity 95% | wind 2.4 m/s (forecast)<br>NDVI 0.77 (composite 2026-09-14) | fires within 50 km, 30 days: 0<br>Model v7 | inputs as of 2026-12-18T00:30Z
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var rectangle_4bd58052980a26e3012b8bbb44236eed = L.rectangle(
+                [[52.650000000000006, -128.85000000000002], [52.75, -128.75]],
+                {"bubblingMouseEvents": true, "color": "#a88b00", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ffe14d", "fillOpacity": 0.9, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 0.5}
+            ).addTo(map_b678b43d8652daee1558e0998269f9a2);
+        
+    
+            rectangle_4bd58052980a26e3012b8bbb44236eed.bindTooltip(
+                `<div>
+                     <b>0.00%</b> chance a lightning fire follows (next 3 days, in the 3x3 cells around)<br>BC | lat 52.7, lon -128.8<hr style='margin:3px 0'>Lightning (last 24 h): 4 lit pixels, about n/a ground-like flashes (3x3 cells)<br>Rain: 58.1 mm last 24 h, 182.2 mm in the 7 days before; 0 days since rain<br>Temp 3.9 &deg;C | humidity 87% | wind 3.9 m/s (forecast)<br>NDVI 0.77 (composite 2026-09-14) | fires within 50 km, 30 days: 0<br>Model v7 | inputs as of 2026-12-18T00:30Z
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var rectangle_7ee21a90578c9656b1be9e92a7f70406 = L.rectangle(
+                [[52.650000000000006, -128.75], [52.75, -128.64999999999998]],
+                {"bubblingMouseEvents": true, "color": "#a88b00", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ffe14d", "fillOpacity": 0.9, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 0.5}
+            ).addTo(map_b678b43d8652daee1558e0998269f9a2);
+        
+    
+            rectangle_7ee21a90578c9656b1be9e92a7f70406.bindTooltip(
+                `<div>
+                     <b>0.02%</b> chance a lightning fire follows (next 3 days, in the 3x3 cells around)<br>BC | lat 52.7, lon -128.7<hr style='margin:3px 0'>Lightning (last 24 h): 4 lit pixels, about n/a ground-like flashes (3x3 cells)<br>Rain: 58.1 mm last 24 h, 182.2 mm in the 7 days before; 0 days since rain<br>Temp 2.8 &deg;C | humidity 91% | wind 3.4 m/s (forecast)<br>NDVI 0.80 (composite 2026-09-14) | fires within 50 km, 30 days: 0<br>Model v7 | inputs as of 2026-12-18T00:30Z
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var rectangle_d7a14de0d2a6733b561cbd36c41aade9 = L.rectangle(
+                [[52.75, -128.95000000000002], [52.849999999999994, -128.85]],
+                {"bubblingMouseEvents": true, "color": "#a88b00", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ffe14d", "fillOpacity": 0.9, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 0.5}
+            ).addTo(map_b678b43d8652daee1558e0998269f9a2);
+        
+    
+            rectangle_d7a14de0d2a6733b561cbd36c41aade9.bindTooltip(
+                `<div>
+                     <b>0.00%</b> chance a lightning fire follows (next 3 days, in the 3x3 cells around)<br>BC | lat 52.8, lon -128.9<hr style='margin:3px 0'>Lightning (last 24 h): 4 lit pixels, about n/a ground-like flashes (3x3 cells)<br>Rain: 55.0 mm last 24 h, 173.2 mm in the 7 days before; 0 days since rain<br>Temp 1.1 &deg;C | humidity 95% | wind 2.0 m/s (forecast)<br>NDVI 0.79 (composite 2026-09-14) | fires within 50 km, 30 days: 0<br>Model v7 | inputs as of 2026-12-18T00:30Z
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var rectangle_fd5417c10b9542ad96f27af3128c04d0 = L.rectangle(
+                [[52.75, -128.85000000000002], [52.849999999999994, -128.75]],
+                {"bubblingMouseEvents": true, "color": "#a88b00", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ffe14d", "fillOpacity": 0.9, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 0.5}
+            ).addTo(map_b678b43d8652daee1558e0998269f9a2);
+        
+    
+            rectangle_fd5417c10b9542ad96f27af3128c04d0.bindTooltip(
+                `<div>
+                     <b>0.02%</b> chance a lightning fire follows (next 3 days, in the 3x3 cells around)<br>BC | lat 52.8, lon -128.8<hr style='margin:3px 0'>Lightning (last 24 h): 4 lit pixels, about n/a ground-like flashes (3x3 cells)<br>Rain: 52.7 mm last 24 h, 164.4 mm in the 7 days before; 0 days since rain<br>Temp 1.5 &deg;C | humidity 95% | wind 1.9 m/s (forecast)<br>NDVI 0.79 (composite 2026-09-14) | fires within 50 km, 30 days: 0<br>Model v7 | inputs as of 2026-12-18T00:30Z
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var rectangle_175549ab225408c93de8d8abd886226b = L.rectangle(
+                [[52.75, -128.75], [52.849999999999994, -128.64999999999998]],
+                {"bubblingMouseEvents": true, "color": "#a88b00", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ffe14d", "fillOpacity": 0.9, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 0.5}
+            ).addTo(map_b678b43d8652daee1558e0998269f9a2);
+        
+    
+            rectangle_175549ab225408c93de8d8abd886226b.bindTooltip(
+                `<div>
+                     <b>0.00%</b> chance a lightning fire follows (next 3 days, in the 3x3 cells around)<br>BC | lat 52.8, lon -128.7<hr style='margin:3px 0'>Lightning (last 24 h): 4 lit pixels, about n/a ground-like flashes (3x3 cells)<br>Rain: 52.6 mm last 24 h, 159.8 mm in the 7 days before; 0 days since rain<br>Temp 1.2 &deg;C | humidity 95% | wind 2.0 m/s (forecast)<br>NDVI 0.80 (composite 2026-09-14) | fires within 50 km, 30 days: 0<br>Model v7 | inputs as of 2026-12-18T00:30Z
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var rectangle_b2b273f45e54f976c2d65853eead12ba = L.rectangle(
+                [[52.85, -128.95000000000002], [52.949999999999996, -128.85]],
+                {"bubblingMouseEvents": true, "color": "#a88b00", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ffe14d", "fillOpacity": 0.9, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 0.5}
+            ).addTo(map_b678b43d8652daee1558e0998269f9a2);
+        
+    
+            rectangle_b2b273f45e54f976c2d65853eead12ba.bindTooltip(
+                `<div>
+                     <b>0.00%</b> chance a lightning fire follows (next 3 days, in the 3x3 cells around)<br>BC | lat 52.9, lon -128.9<hr style='margin:3px 0'>Lightning (last 24 h): 2 lit pixels, about n/a ground-like flashes (3x3 cells)<br>Rain: 46.6 mm last 24 h, 156.4 mm in the 7 days before; 0 days since rain<br>Temp 1.4 &deg;C | humidity 94% | wind 2.1 m/s (forecast)<br>NDVI 0.80 (composite 2026-09-14) | fires within 50 km, 30 days: 0<br>Model v7 | inputs as of 2026-12-18T00:30Z
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var rectangle_1d5a2bc079ebff93b70965b4951574e1 = L.rectangle(
+                [[52.85, -128.85000000000002], [52.949999999999996, -128.75]],
+                {"bubblingMouseEvents": true, "color": "#a88b00", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ffe14d", "fillOpacity": 0.9, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 0.5}
+            ).addTo(map_b678b43d8652daee1558e0998269f9a2);
+        
+    
+            rectangle_1d5a2bc079ebff93b70965b4951574e1.bindTooltip(
+                `<div>
+                     <b>0.01%</b> chance a lightning fire follows (next 3 days, in the 3x3 cells around)<br>BC | lat 52.9, lon -128.8<hr style='margin:3px 0'>Lightning (last 24 h): 2 lit pixels, about n/a ground-like flashes (3x3 cells)<br>Rain: 46.6 mm last 24 h, 156.4 mm in the 7 days before; 0 days since rain<br>Temp -0.3 &deg;C | humidity 97% | wind 2.0 m/s (forecast)<br>NDVI 0.79 (composite 2026-09-14) | fires within 50 km, 30 days: 0<br>Model v7 | inputs as of 2026-12-18T00:30Z
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var rectangle_17b99409a0c434a431a3e899af56198d = L.rectangle(
+                [[53.050000000000004, -129.75], [53.15, -129.64999999999998]],
+                {"bubblingMouseEvents": true, "color": "#a88b00", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ffe14d", "fillOpacity": 0.9, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 0.5}
+            ).addTo(map_b678b43d8652daee1558e0998269f9a2);
+        
+    
+            rectangle_17b99409a0c434a431a3e899af56198d.bindTooltip(
+                `<div>
+                     <b>0.00%</b> chance a lightning fire follows (next 3 days, in the 3x3 cells around)<br>BC | lat 53.1, lon -129.7<hr style='margin:3px 0'>Lightning (last 24 h): 4 lit pixels, about n/a ground-like flashes (3x3 cells)<br>Rain: 60.1 mm last 24 h, 146.8 mm in the 7 days before; 0 days since rain<br>Temp 4.5 &deg;C | humidity 82% | wind 6.2 m/s (forecast)<br>NDVI 0.75 (composite 2026-09-14) | fires within 50 km, 30 days: 0<br>Model v7 | inputs as of 2026-12-18T00:30Z
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var rectangle_036fdc8cfc965b7b3b055dea77577283 = L.rectangle(
+                [[53.150000000000006, -129.95000000000002], [53.25, -129.85]],
+                {"bubblingMouseEvents": true, "color": "#a88b00", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ffe14d", "fillOpacity": 0.9, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 0.5}
+            ).addTo(map_b678b43d8652daee1558e0998269f9a2);
+        
+    
+            rectangle_036fdc8cfc965b7b3b055dea77577283.bindTooltip(
+                `<div>
+                     <b>0.00%</b> chance a lightning fire follows (next 3 days, in the 3x3 cells around)<br>BC | lat 53.2, lon -129.9<hr style='margin:3px 0'>Lightning (last 24 h): 1 lit pixels, about n/a ground-like flashes (3x3 cells)<br>Rain: 54.2 mm last 24 h, 163.9 mm in the 7 days before; 0 days since rain<br>Temp 4.3 &deg;C | humidity 84% | wind 4.9 m/s (forecast)<br>NDVI 0.76 (composite 2026-09-14) | fires within 50 km, 30 days: 0<br>Model v7 | inputs as of 2026-12-18T00:30Z
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var rectangle_a017cbd1487c68bb483578365529beb2 = L.rectangle(
+                [[53.150000000000006, -129.85000000000002], [53.25, -129.75]],
+                {"bubblingMouseEvents": true, "color": "#a88b00", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ffe14d", "fillOpacity": 0.9, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 0.5}
+            ).addTo(map_b678b43d8652daee1558e0998269f9a2);
+        
+    
+            rectangle_a017cbd1487c68bb483578365529beb2.bindTooltip(
+                `<div>
+                     <b>0.00%</b> chance a lightning fire follows (next 3 days, in the 3x3 cells around)<br>BC | lat 53.2, lon -129.8<hr style='margin:3px 0'>Lightning (last 24 h): 4 lit pixels, about n/a ground-like flashes (3x3 cells)<br>Rain: 67.5 mm last 24 h, 162.0 mm in the 7 days before; 0 days since rain<br>Temp 4.2 &deg;C | humidity 85% | wind 5.1 m/s (forecast)<br>NDVI 0.76 (composite 2026-09-14) | fires within 50 km, 30 days: 0<br>Model v7 | inputs as of 2026-12-18T00:30Z
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var rectangle_2aa268ee93ae7464b0982da149d16e24 = L.rectangle(
+                [[53.25, -129.95000000000002], [53.349999999999994, -129.85]],
+                {"bubblingMouseEvents": true, "color": "#a88b00", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ffe14d", "fillOpacity": 0.9, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 0.5}
+            ).addTo(map_b678b43d8652daee1558e0998269f9a2);
+        
+    
+            rectangle_2aa268ee93ae7464b0982da149d16e24.bindTooltip(
+                `<div>
+                     <b>0.00%</b> chance a lightning fire follows (next 3 days, in the 3x3 cells around)<br>BC | lat 53.3, lon -129.9<hr style='margin:3px 0'>Lightning (last 24 h): 1 lit pixels, about n/a ground-like flashes (3x3 cells)<br>Rain: 58.2 mm last 24 h, 163.6 mm in the 7 days before; 0 days since rain<br>Temp 2.6 &deg;C | humidity 91% | wind 3.2 m/s (forecast)<br>NDVI 0.73 (composite 2026-09-14) | fires within 50 km, 30 days: 0<br>Model v7 | inputs as of 2026-12-18T00:30Z
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var rectangle_a9b63053f32f592887dc85952401a130 = L.rectangle(
+                [[53.25, -129.65], [53.349999999999994, -129.54999999999998]],
+                {"bubblingMouseEvents": true, "color": "#a88b00", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ffe14d", "fillOpacity": 0.9, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 0.5}
+            ).addTo(map_b678b43d8652daee1558e0998269f9a2);
+        
+    
+            rectangle_a9b63053f32f592887dc85952401a130.bindTooltip(
+                `<div>
+                     <b>0.00%</b> chance a lightning fire follows (next 3 days, in the 3x3 cells around)<br>BC | lat 53.3, lon -129.6<hr style='margin:3px 0'>Lightning (last 24 h): 3 lit pixels, about n/a ground-like flashes (3x3 cells)<br>Rain: 79.2 mm last 24 h, 158.6 mm in the 7 days before; 0 days since rain<br>Temp 2.8 &deg;C | humidity 92% | wind 4.7 m/s (forecast)<br>NDVI 0.82 (composite 2026-09-14) | fires within 50 km, 30 days: 0<br>Model v7 | inputs as of 2026-12-18T00:30Z
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var rectangle_7c4b76e9e82634e58b78af89d0264dc6 = L.rectangle(
+                [[53.35, -129.55], [53.449999999999996, -129.45]],
+                {"bubblingMouseEvents": true, "color": "#a88b00", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ffe14d", "fillOpacity": 0.9, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 0.5}
+            ).addTo(map_b678b43d8652daee1558e0998269f9a2);
+        
+    
+            rectangle_7c4b76e9e82634e58b78af89d0264dc6.bindTooltip(
+                `<div>
+                     <b>0.00%</b> chance a lightning fire follows (next 3 days, in the 3x3 cells around)<br>BC | lat 53.4, lon -129.5<hr style='margin:3px 0'>Lightning (last 24 h): 3 lit pixels, about n/a ground-like flashes (3x3 cells)<br>Rain: 75.6 mm last 24 h, 140.5 mm in the 7 days before; 0 days since rain<br>Temp 3.2 &deg;C | humidity 89% | wind 3.2 m/s (forecast)<br>NDVI 0.83 (composite 2026-09-14) | fires within 50 km, 30 days: 0<br>Model v7 | inputs as of 2026-12-18T00:30Z
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var rectangle_362117102e542ec89c120c690e6a3047 = L.rectangle(
+                [[53.35, -129.35000000000002], [53.449999999999996, -129.25]],
+                {"bubblingMouseEvents": true, "color": "#a88b00", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ffe14d", "fillOpacity": 0.9, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 0.5}
+            ).addTo(map_b678b43d8652daee1558e0998269f9a2);
+        
+    
+            rectangle_362117102e542ec89c120c690e6a3047.bindTooltip(
+                `<div>
+                     <b>0.02%</b> chance a lightning fire follows (next 3 days, in the 3x3 cells around)<br>BC | lat 53.4, lon -129.3<hr style='margin:3px 0'>Lightning (last 24 h): 3 lit pixels, about n/a ground-like flashes (3x3 cells)<br>Rain: 43.6 mm last 24 h, 140.8 mm in the 7 days before; 0 days since rain<br>Temp 1.8 &deg;C | humidity 95% | wind 2.3 m/s (forecast)<br>NDVI 0.78 (composite 2026-09-14) | fires within 50 km, 30 days: 0<br>Model v7 | inputs as of 2026-12-18T00:30Z
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var rectangle_1797a572173770a53e849a56affb2ad0 = L.rectangle(
+                [[53.45, -129.45000000000002], [53.55, -129.35]],
+                {"bubblingMouseEvents": true, "color": "#a88b00", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ffe14d", "fillOpacity": 0.9, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 0.5}
+            ).addTo(map_b678b43d8652daee1558e0998269f9a2);
+        
+    
+            rectangle_1797a572173770a53e849a56affb2ad0.bindTooltip(
+                `<div>
+                     <b>0.03%</b> chance a lightning fire follows (next 3 days, in the 3x3 cells around)<br>BC | lat 53.5, lon -129.4<hr style='margin:3px 0'>Lightning (last 24 h): 3 lit pixels, about n/a ground-like flashes (3x3 cells)<br>Rain: 60.4 mm last 24 h, 115.7 mm in the 7 days before; 0 days since rain<br>Temp 0.9 &deg;C | humidity 94% | wind 2.0 m/s (forecast)<br>NDVI 0.80 (composite 2026-09-14) | fires within 50 km, 30 days: 0<br>Model v7 | inputs as of 2026-12-18T00:30Z
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var rectangle_4f6efb24afc66a6e8c580782dc8124f5 = L.rectangle(
+                [[53.45, -129.35000000000002], [53.55, -129.25]],
+                {"bubblingMouseEvents": true, "color": "#a88b00", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ffe14d", "fillOpacity": 0.9, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 0.5}
+            ).addTo(map_b678b43d8652daee1558e0998269f9a2);
+        
+    
+            rectangle_4f6efb24afc66a6e8c580782dc8124f5.bindTooltip(
+                `<div>
+                     <b>0.01%</b> chance a lightning fire follows (next 3 days, in the 3x3 cells around)<br>BC | lat 53.5, lon -129.3<hr style='margin:3px 0'>Lightning (last 24 h): 3 lit pixels, about n/a ground-like flashes (3x3 cells)<br>Rain: 50.8 mm last 24 h, 133.2 mm in the 7 days before; 0 days since rain<br>Temp 1.4 &deg;C | humidity 97% | wind 1.7 m/s (forecast)<br>NDVI 0.77 (composite 2026-09-14) | fires within 50 km, 30 days: 0<br>Model v7 | inputs as of 2026-12-18T00:30Z
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var rectangle_ab64b9daae0a683da01e0817b41cc2b5 = L.rectangle(
+                [[53.550000000000004, -129.55], [53.65, -129.45]],
+                {"bubblingMouseEvents": true, "color": "#a88b00", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ffe14d", "fillOpacity": 0.9, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 0.5}
+            ).addTo(map_b678b43d8652daee1558e0998269f9a2);
+        
+    
+            rectangle_ab64b9daae0a683da01e0817b41cc2b5.bindTooltip(
+                `<div>
+                     <b>0.00%</b> chance a lightning fire follows (next 3 days, in the 3x3 cells around)<br>BC | lat 53.6, lon -129.5<hr style='margin:3px 0'>Lightning (last 24 h): 3 lit pixels, about n/a ground-like flashes (3x3 cells)<br>Rain: 57.4 mm last 24 h, 106.5 mm in the 7 days before; 0 days since rain<br>Temp 0.5 &deg;C | humidity 97% | wind 0.9 m/s (forecast)<br>NDVI 0.74 (composite 2026-09-14) | fires within 50 km, 30 days: 0<br>Model v7 | inputs as of 2026-12-18T00:30Z
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var rectangle_fc02c9c87f0d12a7e6ffa06e080e57f7 = L.rectangle(
+                [[53.550000000000004, -129.45000000000002], [53.65, -129.35]],
+                {"bubblingMouseEvents": true, "color": "#a88b00", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ffe14d", "fillOpacity": 0.9, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 0.5}
+            ).addTo(map_b678b43d8652daee1558e0998269f9a2);
+        
+    
+            rectangle_fc02c9c87f0d12a7e6ffa06e080e57f7.bindTooltip(
+                `<div>
+                     <b>0.00%</b> chance a lightning fire follows (next 3 days, in the 3x3 cells around)<br>BC | lat 53.6, lon -129.4<hr style='margin:3px 0'>Lightning (last 24 h): 3 lit pixels, about n/a ground-like flashes (3x3 cells)<br>Rain: 57.0 mm last 24 h, 114.3 mm in the 7 days before; 0 days since rain<br>Temp -0.6 &deg;C | humidity 97% | wind 1.8 m/s (forecast)<br>NDVI 0.75 (composite 2026-09-14) | fires within 50 km, 30 days: 0<br>Model v7 | inputs as of 2026-12-18T00:30Z
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var rectangle_235860aca0e47480817b9ab77c159642 = L.rectangle(
+                [[53.550000000000004, -129.35000000000002], [53.65, -129.25]],
+                {"bubblingMouseEvents": true, "color": "#a88b00", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ffe14d", "fillOpacity": 0.9, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 0.5}
+            ).addTo(map_b678b43d8652daee1558e0998269f9a2);
+        
+    
+            rectangle_235860aca0e47480817b9ab77c159642.bindTooltip(
+                `<div>
+                     <b>0.00%</b> chance a lightning fire follows (next 3 days, in the 3x3 cells around)<br>BC | lat 53.6, lon -129.3<hr style='margin:3px 0'>Lightning (last 24 h): 3 lit pixels, about n/a ground-like flashes (3x3 cells)<br>Rain: 52.3 mm last 24 h, 115.4 mm in the 7 days before; 0 days since rain<br>Temp -0.2 &deg;C | humidity 97% | wind 1.7 m/s (forecast)<br>NDVI 0.75 (composite 2026-09-14) | fires within 50 km, 30 days: 0<br>Model v7 | inputs as of 2026-12-18T00:30Z
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var rectangle_70b2ff34de84ddd1a8520f211aa71967 = L.rectangle(
+                [[53.650000000000006, -130.25], [53.75, -130.14999999999998]],
+                {"bubblingMouseEvents": true, "color": "#a88b00", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ffe14d", "fillOpacity": 0.9, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 0.5}
+            ).addTo(map_b678b43d8652daee1558e0998269f9a2);
+        
+    
+            rectangle_70b2ff34de84ddd1a8520f211aa71967.bindTooltip(
+                `<div>
+                     <b>0.00%</b> chance a lightning fire follows (next 3 days, in the 3x3 cells around)<br>BC | lat 53.7, lon -130.2<hr style='margin:3px 0'>Lightning (last 24 h): 1 lit pixels, about n/a ground-like flashes (3x3 cells)<br>Rain: 42.1 mm last 24 h, 66.0 mm in the 7 days before; 0 days since rain<br>Temp 2.4 &deg;C | humidity 93% | wind 2.1 m/s (forecast)<br>NDVI 0.76 (composite 2026-09-14) | fires within 50 km, 30 days: 0<br>Model v7 | inputs as of 2026-12-18T00:30Z
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var rectangle_0a783631721a75ee2c755836f4cdf818 = L.rectangle(
+                [[53.650000000000006, -130.05], [53.75, -129.95]],
+                {"bubblingMouseEvents": true, "color": "#a88b00", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ffe14d", "fillOpacity": 0.9, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 0.5}
+            ).addTo(map_b678b43d8652daee1558e0998269f9a2);
+        
+    
+            rectangle_0a783631721a75ee2c755836f4cdf818.bindTooltip(
+                `<div>
+                     <b>0.00%</b> chance a lightning fire follows (next 3 days, in the 3x3 cells around)<br>BC | lat 53.7, lon -130.0<hr style='margin:3px 0'>Lightning (last 24 h): 1 lit pixels, about n/a ground-like flashes (3x3 cells)<br>Rain: 46.8 mm last 24 h, 64.7 mm in the 7 days before; 0 days since rain<br>Temp 0.7 &deg;C | humidity 94% | wind 2.2 m/s (forecast)<br>NDVI 0.78 (composite 2026-09-14) | fires within 50 km, 30 days: 0<br>Model v7 | inputs as of 2026-12-18T00:30Z
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var rectangle_84d11f30f9b5198c404c9c5b2d0be5bb = L.rectangle(
+                [[53.75, -130.25], [53.849999999999994, -130.14999999999998]],
+                {"bubblingMouseEvents": true, "color": "#a88b00", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ffe14d", "fillOpacity": 0.9, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 0.5}
+            ).addTo(map_b678b43d8652daee1558e0998269f9a2);
+        
+    
+            rectangle_84d11f30f9b5198c404c9c5b2d0be5bb.bindTooltip(
+                `<div>
+                     <b>0.03%</b> chance a lightning fire follows (next 3 days, in the 3x3 cells around)<br>BC | lat 53.8, lon -130.2<hr style='margin:3px 0'>Lightning (last 24 h): 1 lit pixels, about n/a ground-like flashes (3x3 cells)<br>Rain: 34.8 mm last 24 h, 49.5 mm in the 7 days before; 0 days since rain<br>Temp 1.1 &deg;C | humidity 95% | wind 2.4 m/s (forecast)<br>NDVI 0.76 (composite 2026-09-14) | fires within 50 km, 30 days: 0<br>Model v7 | inputs as of 2026-12-18T00:30Z
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var rectangle_a8054b469597b2767892c0f2b3f306b5 = L.rectangle(
+                [[53.75, -130.15], [53.849999999999994, -130.04999999999998]],
+                {"bubblingMouseEvents": true, "color": "#a88b00", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ffe14d", "fillOpacity": 0.9, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 0.5}
+            ).addTo(map_b678b43d8652daee1558e0998269f9a2);
+        
+    
+            rectangle_a8054b469597b2767892c0f2b3f306b5.bindTooltip(
+                `<div>
+                     <b>0.00%</b> chance a lightning fire follows (next 3 days, in the 3x3 cells around)<br>BC | lat 53.8, lon -130.1<hr style='margin:3px 0'>Lightning (last 24 h): 1 lit pixels, about n/a ground-like flashes (3x3 cells)<br>Rain: 34.9 mm last 24 h, 50.6 mm in the 7 days before; 0 days since rain<br>Temp 0.5 &deg;C | humidity 95% | wind 2.5 m/s (forecast)<br>NDVI 0.76 (composite 2026-09-14) | fires within 50 km, 30 days: 0<br>Model v7 | inputs as of 2026-12-18T00:30Z
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var rectangle_f55a49ca0f015a4f650053031d38027e = L.rectangle(
+                [[53.75, -130.05], [53.849999999999994, -129.95]],
+                {"bubblingMouseEvents": true, "color": "#a88b00", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ffe14d", "fillOpacity": 0.9, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 0.5}
+            ).addTo(map_b678b43d8652daee1558e0998269f9a2);
+        
+    
+            rectangle_f55a49ca0f015a4f650053031d38027e.bindTooltip(
+                `<div>
+                     <b>0.03%</b> chance a lightning fire follows (next 3 days, in the 3x3 cells around)<br>BC | lat 53.8, lon -130.0<hr style='margin:3px 0'>Lightning (last 24 h): 1 lit pixels, about n/a ground-like flashes (3x3 cells)<br>Rain: 35.4 mm last 24 h, 57.2 mm in the 7 days before; 0 days since rain<br>Temp 1.3 &deg;C | humidity 93% | wind 1.8 m/s (forecast)<br>NDVI 0.73 (composite 2026-09-14) | fires within 50 km, 30 days: 0<br>Model v7 | inputs as of 2026-12-18T00:30Z
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var rectangle_fedb85c2ba52292d030ad9d6762d4451 = L.rectangle(
+                [[53.85, -130.25], [53.949999999999996, -130.14999999999998]],
+                {"bubblingMouseEvents": true, "color": "#a88b00", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ffe14d", "fillOpacity": 0.9, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 0.5}
+            ).addTo(map_b678b43d8652daee1558e0998269f9a2);
+        
+    
+            rectangle_fedb85c2ba52292d030ad9d6762d4451.bindTooltip(
+                `<div>
+                     <b>0.03%</b> chance a lightning fire follows (next 3 days, in the 3x3 cells around)<br>BC | lat 53.9, lon -130.2<hr style='margin:3px 0'>Lightning (last 24 h): 1 lit pixels, about n/a ground-like flashes (3x3 cells)<br>Rain: 22.4 mm last 24 h, 35.1 mm in the 7 days before; 1 days since rain<br>Temp 2.2 &deg;C | humidity 89% | wind 4.1 m/s (forecast)<br>NDVI 0.74 (composite 2026-09-14) | fires within 50 km, 30 days: 0<br>Model v7 | inputs as of 2026-12-18T00:30Z
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var rectangle_96dc947d70a53b682e7817a121a39ff9 = L.rectangle(
+                [[53.85, -130.05], [53.949999999999996, -129.95]],
+                {"bubblingMouseEvents": true, "color": "#a88b00", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ffe14d", "fillOpacity": 0.9, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 0.5}
+            ).addTo(map_b678b43d8652daee1558e0998269f9a2);
+        
+    
+            rectangle_96dc947d70a53b682e7817a121a39ff9.bindTooltip(
+                `<div>
+                     <b>0.02%</b> chance a lightning fire follows (next 3 days, in the 3x3 cells around)<br>BC | lat 53.9, lon -130.0<hr style='margin:3px 0'>Lightning (last 24 h): 1 lit pixels, about n/a ground-like flashes (3x3 cells)<br>Rain: 25.5 mm last 24 h, 49.8 mm in the 7 days before; 0 days since rain<br>Temp 2.5 &deg;C | humidity 92% | wind 2.1 m/s (forecast)<br>NDVI 0.72 (composite 2026-09-14) | fires within 50 km, 30 days: 0<br>Model v7 | inputs as of 2026-12-18T00:30Z
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var feature_group_ba7096361200129cd764365e5934973f = L.featureGroup(
                 {
 }
             );
         
     
-            var circle_marker_1d06febc35b3fe3f2d6c11fdb909f869 = L.circleMarker(
+            var circle_marker_ddf9552b15b41974d1e1ee4fd8dcb355 = L.circleMarker(
+                [51.6, -128.1],
+                {"bubblingMouseEvents": true, "color": "#a88b00", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ffe14d", "fillOpacity": 0.95, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3.2, "stroke": true, "weight": 0.7}
+            ).addTo(feature_group_ba7096361200129cd764365e5934973f);
+        
+    
+            circle_marker_ddf9552b15b41974d1e1ee4fd8dcb355.bindTooltip(
+                `<div>
+                     <b>0.00%</b> chance a lightning fire follows (next 3 days, in the 3x3 cells around)<br>BC | lat 51.6, lon -128.1<hr style='margin:3px 0'>Lightning (last 24 h): 2 lit pixels, about n/a ground-like flashes (3x3 cells)<br>Rain: 19.6 mm last 24 h, 122.2 mm in the 7 days before; 1 days since rain<br>Temp 4.0 &deg;C | humidity 90% | wind 5.2 m/s (forecast)<br>NDVI 0.68 (composite 2026-09-14) | fires within 50 km, 30 days: 0<br>Model v7 | inputs as of 2026-12-18T00:30Z
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_b4c824f009b77fd6b7ee13c74cc7b43f = L.circleMarker(
+                [52.1, -128.2],
+                {"bubblingMouseEvents": true, "color": "#a88b00", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ffe14d", "fillOpacity": 0.95, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3.2, "stroke": true, "weight": 0.7}
+            ).addTo(feature_group_ba7096361200129cd764365e5934973f);
+        
+    
+            circle_marker_b4c824f009b77fd6b7ee13c74cc7b43f.bindTooltip(
+                `<div>
+                     <b>0.01%</b> chance a lightning fire follows (next 3 days, in the 3x3 cells around)<br>BC | lat 52.1, lon -128.2<hr style='margin:3px 0'>Lightning (last 24 h): 2 lit pixels, about n/a ground-like flashes (3x3 cells)<br>Rain: 10.6 mm last 24 h, 106.7 mm in the 7 days before; 0 days since rain<br>Temp 3.8 &deg;C | humidity 89% | wind 4.1 m/s (forecast)<br>NDVI 0.64 (composite 2026-09-14) | fires within 50 km, 30 days: 0<br>Model v7 | inputs as of 2026-12-18T00:30Z
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_232d155323a039e31e7a035c79f430fe = L.circleMarker(
+                [52.1, -128.0],
+                {"bubblingMouseEvents": true, "color": "#a88b00", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ffe14d", "fillOpacity": 0.95, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3.2, "stroke": true, "weight": 0.7}
+            ).addTo(feature_group_ba7096361200129cd764365e5934973f);
+        
+    
+            circle_marker_232d155323a039e31e7a035c79f430fe.bindTooltip(
+                `<div>
+                     <b>0.01%</b> chance a lightning fire follows (next 3 days, in the 3x3 cells around)<br>BC | lat 52.1, lon -128.0<hr style='margin:3px 0'>Lightning (last 24 h): 2 lit pixels, about n/a ground-like flashes (3x3 cells)<br>Rain: 13.0 mm last 24 h, 164.5 mm in the 7 days before; 0 days since rain<br>Temp 3.0 &deg;C | humidity 93% | wind 3.7 m/s (forecast)<br>NDVI 0.75 (composite 2026-09-14) | fires within 50 km, 30 days: 0<br>Model v7 | inputs as of 2026-12-18T00:30Z
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_dacda9a44a87a850b350a8ea472e938b = L.circleMarker(
+                [52.2, -128.4],
+                {"bubblingMouseEvents": true, "color": "#a88b00", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ffe14d", "fillOpacity": 0.95, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3.2, "stroke": true, "weight": 0.7}
+            ).addTo(feature_group_ba7096361200129cd764365e5934973f);
+        
+    
+            circle_marker_dacda9a44a87a850b350a8ea472e938b.bindTooltip(
+                `<div>
+                     <b>0.00%</b> chance a lightning fire follows (next 3 days, in the 3x3 cells around)<br>BC | lat 52.2, lon -128.4<hr style='margin:3px 0'>Lightning (last 24 h): 2 lit pixels, about n/a ground-like flashes (3x3 cells)<br>Rain: 11.2 mm last 24 h, 114.3 mm in the 7 days before; 0 days since rain<br>Temp 5.2 &deg;C | humidity 83% | wind 7.7 m/s (forecast)<br>NDVI 0.73 (composite 2026-09-14) | fires within 50 km, 30 days: 0<br>Model v7 | inputs as of 2026-12-18T00:30Z
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_d7d64b3d6822b22dd8e3a960d66927c8 = L.circleMarker(
+                [52.2, -128.3],
+                {"bubblingMouseEvents": true, "color": "#a88b00", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ffe14d", "fillOpacity": 0.95, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3.2, "stroke": true, "weight": 0.7}
+            ).addTo(feature_group_ba7096361200129cd764365e5934973f);
+        
+    
+            circle_marker_d7d64b3d6822b22dd8e3a960d66927c8.bindTooltip(
+                `<div>
+                     <b>0.01%</b> chance a lightning fire follows (next 3 days, in the 3x3 cells around)<br>BC | lat 52.2, lon -128.3<hr style='margin:3px 0'>Lightning (last 24 h): 1 lit pixels, about n/a ground-like flashes (3x3 cells)<br>Rain: 11.9 mm last 24 h, 120.9 mm in the 7 days before; 0 days since rain<br>Temp 4.9 &deg;C | humidity 84% | wind 7.1 m/s (forecast)<br>NDVI 0.73 (composite 2026-09-14) | fires within 50 km, 30 days: 0<br>Model v7 | inputs as of 2026-12-18T00:30Z
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_cd5c9c203560380588852f0f5a68db66 = L.circleMarker(
+                [52.2, -128.0],
+                {"bubblingMouseEvents": true, "color": "#a88b00", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ffe14d", "fillOpacity": 0.95, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3.2, "stroke": true, "weight": 0.7}
+            ).addTo(feature_group_ba7096361200129cd764365e5934973f);
+        
+    
+            circle_marker_cd5c9c203560380588852f0f5a68db66.bindTooltip(
+                `<div>
+                     <b>0.01%</b> chance a lightning fire follows (next 3 days, in the 3x3 cells around)<br>BC | lat 52.2, lon -128.0<hr style='margin:3px 0'>Lightning (last 24 h): 3 lit pixels, about n/a ground-like flashes (3x3 cells)<br>Rain: 15.1 mm last 24 h, 181.3 mm in the 7 days before; 0 days since rain<br>Temp 2.1 &deg;C | humidity 96% | wind 3.0 m/s (forecast)<br>NDVI 0.74 (composite 2026-09-14) | fires within 50 km, 30 days: 0<br>Model v7 | inputs as of 2026-12-18T00:30Z
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_a3510268d7f9b3e8dd326247d5f3afc5 = L.circleMarker(
+                [52.2, -127.8],
+                {"bubblingMouseEvents": true, "color": "#a88b00", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ffe14d", "fillOpacity": 0.95, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3.2, "stroke": true, "weight": 0.7}
+            ).addTo(feature_group_ba7096361200129cd764365e5934973f);
+        
+    
+            circle_marker_a3510268d7f9b3e8dd326247d5f3afc5.bindTooltip(
+                `<div>
+                     <b>0.01%</b> chance a lightning fire follows (next 3 days, in the 3x3 cells around)<br>BC | lat 52.2, lon -127.8<hr style='margin:3px 0'>Lightning (last 24 h): 1 lit pixels, about n/a ground-like flashes (3x3 cells)<br>Rain: 19.7 mm last 24 h, 262.3 mm in the 7 days before; 0 days since rain<br>Temp 4.3 &deg;C | humidity 86% | wind 6.0 m/s (forecast)<br>NDVI 0.77 (composite 2026-09-14) | fires within 50 km, 30 days: 0<br>Model v7 | inputs as of 2026-12-18T00:30Z
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_7320485330707d86e886af32d6f2911d = L.circleMarker(
+                [52.3, -128.7],
+                {"bubblingMouseEvents": true, "color": "#a88b00", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ffe14d", "fillOpacity": 0.95, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3.2, "stroke": true, "weight": 0.7}
+            ).addTo(feature_group_ba7096361200129cd764365e5934973f);
+        
+    
+            circle_marker_7320485330707d86e886af32d6f2911d.bindTooltip(
+                `<div>
+                     <b>0.01%</b> chance a lightning fire follows (next 3 days, in the 3x3 cells around)<br>BC | lat 52.3, lon -128.7<hr style='margin:3px 0'>Lightning (last 24 h): 7 lit pixels, about n/a ground-like flashes (3x3 cells)<br>Rain: 26.3 mm last 24 h, 149.5 mm in the 7 days before; 0 days since rain<br>Temp 6.2 &deg;C | humidity 74% | wind 9.3 m/s (forecast)<br>NDVI 0.78 (composite 2026-09-14) | fires within 50 km, 30 days: 0<br>Model v7 | inputs as of 2026-12-18T00:30Z
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_c6634d7d19c7d0755f044333023156e8 = L.circleMarker(
+                [52.3, -128.3],
+                {"bubblingMouseEvents": true, "color": "#a88b00", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ffe14d", "fillOpacity": 0.95, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3.2, "stroke": true, "weight": 0.7}
+            ).addTo(feature_group_ba7096361200129cd764365e5934973f);
+        
+    
+            circle_marker_c6634d7d19c7d0755f044333023156e8.bindTooltip(
+                `<div>
+                     <b>0.00%</b> chance a lightning fire follows (next 3 days, in the 3x3 cells around)<br>BC | lat 52.3, lon -128.3<hr style='margin:3px 0'>Lightning (last 24 h): 2 lit pixels, about n/a ground-like flashes (3x3 cells)<br>Rain: 16.7 mm last 24 h, 136.1 mm in the 7 days before; 0 days since rain<br>Temp 4.4 &deg;C | humidity 87% | wind 5.2 m/s (forecast)<br>NDVI 0.68 (composite 2026-09-14) | fires within 50 km, 30 days: 0<br>Model v7 | inputs as of 2026-12-18T00:30Z
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_2e4bc58e6ff977f47f3d3e1b88385068 = L.circleMarker(
+                [52.3, -128.0],
+                {"bubblingMouseEvents": true, "color": "#a88b00", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ffe14d", "fillOpacity": 0.95, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3.2, "stroke": true, "weight": 0.7}
+            ).addTo(feature_group_ba7096361200129cd764365e5934973f);
+        
+    
+            circle_marker_2e4bc58e6ff977f47f3d3e1b88385068.bindTooltip(
+                `<div>
+                     <b>0.00%</b> chance a lightning fire follows (next 3 days, in the 3x3 cells around)<br>BC | lat 52.3, lon -128.0<hr style='margin:3px 0'>Lightning (last 24 h): 3 lit pixels, about n/a ground-like flashes (3x3 cells)<br>Rain: 20.7 mm last 24 h, 200.1 mm in the 7 days before; 0 days since rain<br>Temp 3.9 &deg;C | humidity 89% | wind 4.8 m/s (forecast)<br>NDVI 0.77 (composite 2026-09-14) | fires within 50 km, 30 days: 0<br>Model v7 | inputs as of 2026-12-18T00:30Z
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_12a78f76f960987037937e8c4bebdde3 = L.circleMarker(
+                [52.3, -127.9],
+                {"bubblingMouseEvents": true, "color": "#a88b00", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ffe14d", "fillOpacity": 0.95, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3.2, "stroke": true, "weight": 0.7}
+            ).addTo(feature_group_ba7096361200129cd764365e5934973f);
+        
+    
+            circle_marker_12a78f76f960987037937e8c4bebdde3.bindTooltip(
+                `<div>
+                     <b>0.03%</b> chance a lightning fire follows (next 3 days, in the 3x3 cells around)<br>BC | lat 52.3, lon -127.9<hr style='margin:3px 0'>Lightning (last 24 h): 1 lit pixels, about n/a ground-like flashes (3x3 cells)<br>Rain: 26.4 mm last 24 h, 248.6 mm in the 7 days before; 0 days since rain<br>Temp 0.8 &deg;C | humidity 97% | wind 2.4 m/s (forecast)<br>NDVI 0.74 (composite 2026-09-14) | fires within 50 km, 30 days: 0<br>Model v7 | inputs as of 2026-12-18T00:30Z
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_6307195b6ac084781628075d1f725117 = L.circleMarker(
+                [52.3, -127.8],
+                {"bubblingMouseEvents": true, "color": "#a88b00", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ffe14d", "fillOpacity": 0.95, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3.2, "stroke": true, "weight": 0.7}
+            ).addTo(feature_group_ba7096361200129cd764365e5934973f);
+        
+    
+            circle_marker_6307195b6ac084781628075d1f725117.bindTooltip(
+                `<div>
+                     <b>0.00%</b> chance a lightning fire follows (next 3 days, in the 3x3 cells around)<br>BC | lat 52.3, lon -127.8<hr style='margin:3px 0'>Lightning (last 24 h): 1 lit pixels, about n/a ground-like flashes (3x3 cells)<br>Rain: 29.7 mm last 24 h, 286.1 mm in the 7 days before; 0 days since rain<br>Temp 2.4 &deg;C | humidity 94% | wind 4.4 m/s (forecast)<br>NDVI 0.74 (composite 2026-09-14) | fires within 50 km, 30 days: 0<br>Model v7 | inputs as of 2026-12-18T00:30Z
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_0ebeb0b3310ccd38da1626171f08a35c = L.circleMarker(
                 [52.4, -131.5],
                 {"bubblingMouseEvents": true, "color": "#a88b00", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ffe14d", "fillOpacity": 0.95, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3.2, "stroke": true, "weight": 0.7}
-            ).addTo(feature_group_1c45fe391d0ac5ec1f740d1a398e8322);
+            ).addTo(feature_group_ba7096361200129cd764365e5934973f);
         
     
-            circle_marker_1d06febc35b3fe3f2d6c11fdb909f869.bindTooltip(
+            circle_marker_0ebeb0b3310ccd38da1626171f08a35c.bindTooltip(
                 `<div>
-                     <b>0.02%</b> chance a lightning fire follows (next 3 days, in the 3x3 cells around)<br>BC | lat 52.4, lon -131.5<hr style='margin:3px 0'>Lightning (last 24 h): 2 lit pixels, about n/a ground-like flashes (3x3 cells)<br>Rain: 23.0 mm last 24 h, 104.3 mm in the 7 days before; 0 days since rain<br>Temp 4.3 &deg;C | humidity 86% | wind 8.1 m/s (forecast)<br>NDVI 0.82 (composite 2026-09-14) | fires within 50 km, 30 days: 0<br>Model v7 | inputs as of 2026-12-17T20:20Z
+                     <b>0.02%</b> chance a lightning fire follows (next 3 days, in the 3x3 cells around)<br>BC | lat 52.4, lon -131.5<hr style='margin:3px 0'>Lightning (last 24 h): 2 lit pixels, about n/a ground-like flashes (3x3 cells)<br>Rain: 25.5 mm last 24 h, 99.4 mm in the 7 days before; 0 days since rain<br>Temp 2.8 &deg;C | humidity 89% | wind 7.5 m/s (forecast)<br>NDVI 0.82 (composite 2026-09-14) | fires within 50 km, 30 days: 0<br>Model v7 | inputs as of 2026-12-18T00:30Z
                  </div>`,
                 {
   "sticky": true,
@@ -430,15 +1470,127 @@ NDVI composite 2026-09-14 (monthly Colab file) | page built 2026-12-17 22:28 UTC
             );
         
     
-            var circle_marker_fa88c8c9d78d9d12c6a6bcc45f6e4e6f = L.circleMarker(
+            var circle_marker_ff5dc383a19a2ccccd8d8a1506a5253a = L.circleMarker(
+                [52.4, -128.7],
+                {"bubblingMouseEvents": true, "color": "#a88b00", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ffe14d", "fillOpacity": 0.95, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3.2, "stroke": true, "weight": 0.7}
+            ).addTo(feature_group_ba7096361200129cd764365e5934973f);
+        
+    
+            circle_marker_ff5dc383a19a2ccccd8d8a1506a5253a.bindTooltip(
+                `<div>
+                     <b>0.00%</b> chance a lightning fire follows (next 3 days, in the 3x3 cells around)<br>BC | lat 52.4, lon -128.7<hr style='margin:3px 0'>Lightning (last 24 h): 4 lit pixels, about n/a ground-like flashes (3x3 cells)<br>Rain: 32.9 mm last 24 h, 158.8 mm in the 7 days before; 0 days since rain<br>Temp 3.9 &deg;C | humidity 88% | wind 3.8 m/s (forecast)<br>NDVI 0.75 (composite 2026-09-14) | fires within 50 km, 30 days: 0<br>Model v7 | inputs as of 2026-12-18T00:30Z
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_fc78e06acdbdd5746e1beb336817f93a = L.circleMarker(
+                [52.4, -128.4],
+                {"bubblingMouseEvents": true, "color": "#a88b00", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ffe14d", "fillOpacity": 0.95, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3.2, "stroke": true, "weight": 0.7}
+            ).addTo(feature_group_ba7096361200129cd764365e5934973f);
+        
+    
+            circle_marker_fc78e06acdbdd5746e1beb336817f93a.bindTooltip(
+                `<div>
+                     <b>0.00%</b> chance a lightning fire follows (next 3 days, in the 3x3 cells around)<br>BC | lat 52.4, lon -128.4<hr style='margin:3px 0'>Lightning (last 24 h): 4 lit pixels, about n/a ground-like flashes (3x3 cells)<br>Rain: 22.8 mm last 24 h, 146.7 mm in the 7 days before; 0 days since rain<br>Temp 3.3 &deg;C | humidity 92% | wind 4.1 m/s (forecast)<br>NDVI 0.75 (composite 2026-09-14) | fires within 50 km, 30 days: 0<br>Model v7 | inputs as of 2026-12-18T00:30Z
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_f9619198b96f22212c6877648a8eada2 = L.circleMarker(
+                [52.4, -128.3],
+                {"bubblingMouseEvents": true, "color": "#a88b00", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ffe14d", "fillOpacity": 0.95, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3.2, "stroke": true, "weight": 0.7}
+            ).addTo(feature_group_ba7096361200129cd764365e5934973f);
+        
+    
+            circle_marker_f9619198b96f22212c6877648a8eada2.bindTooltip(
+                `<div>
+                     <b>0.00%</b> chance a lightning fire follows (next 3 days, in the 3x3 cells around)<br>BC | lat 52.4, lon -128.3<hr style='margin:3px 0'>Lightning (last 24 h): 2 lit pixels, about n/a ground-like flashes (3x3 cells)<br>Rain: 24.4 mm last 24 h, 161.1 mm in the 7 days before; 0 days since rain<br>Temp 4.0 &deg;C | humidity 88% | wind 5.4 m/s (forecast)<br>NDVI 0.75 (composite 2026-09-14) | fires within 50 km, 30 days: 0<br>Model v7 | inputs as of 2026-12-18T00:30Z
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_897ff41a52d3d8ddfcd707e3879d6617 = L.circleMarker(
+                [52.4, -128.0],
+                {"bubblingMouseEvents": true, "color": "#a88b00", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ffe14d", "fillOpacity": 0.95, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3.2, "stroke": true, "weight": 0.7}
+            ).addTo(feature_group_ba7096361200129cd764365e5934973f);
+        
+    
+            circle_marker_897ff41a52d3d8ddfcd707e3879d6617.bindTooltip(
+                `<div>
+                     <b>0.01%</b> chance a lightning fire follows (next 3 days, in the 3x3 cells around)<br>BC | lat 52.4, lon -128.0<hr style='margin:3px 0'>Lightning (last 24 h): 1 lit pixels, about n/a ground-like flashes (3x3 cells)<br>Rain: 31.8 mm last 24 h, 250.9 mm in the 7 days before; 0 days since rain<br>Temp 1.1 &deg;C | humidity 97% | wind 2.4 m/s (forecast)<br>NDVI 0.77 (composite 2026-09-14) | fires within 50 km, 30 days: 0<br>Model v7 | inputs as of 2026-12-18T00:30Z
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_ef4ebf5bb3ead59f73cdc5fdb529a804 = L.circleMarker(
+                [52.4, -127.9],
+                {"bubblingMouseEvents": true, "color": "#a88b00", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ffe14d", "fillOpacity": 0.95, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3.2, "stroke": true, "weight": 0.7}
+            ).addTo(feature_group_ba7096361200129cd764365e5934973f);
+        
+    
+            circle_marker_ef4ebf5bb3ead59f73cdc5fdb529a804.bindTooltip(
+                `<div>
+                     <b>0.00%</b> chance a lightning fire follows (next 3 days, in the 3x3 cells around)<br>BC | lat 52.4, lon -127.9<hr style='margin:3px 0'>Lightning (last 24 h): 1 lit pixels, about n/a ground-like flashes (3x3 cells)<br>Rain: 36.6 mm last 24 h, 299.4 mm in the 7 days before; 0 days since rain<br>Temp 1.9 &deg;C | humidity 94% | wind 3.3 m/s (forecast)<br>NDVI 0.77 (composite 2026-09-14) | fires within 50 km, 30 days: 0<br>Model v7 | inputs as of 2026-12-18T00:30Z
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_e3a8eb9120fe50d6537bd479f28fc1d5 = L.circleMarker(
+                [52.4, -127.8],
+                {"bubblingMouseEvents": true, "color": "#a88b00", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ffe14d", "fillOpacity": 0.95, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3.2, "stroke": true, "weight": 0.7}
+            ).addTo(feature_group_ba7096361200129cd764365e5934973f);
+        
+    
+            circle_marker_e3a8eb9120fe50d6537bd479f28fc1d5.bindTooltip(
+                `<div>
+                     <b>0.01%</b> chance a lightning fire follows (next 3 days, in the 3x3 cells around)<br>BC | lat 52.4, lon -127.8<hr style='margin:3px 0'>Lightning (last 24 h): 1 lit pixels, about n/a ground-like flashes (3x3 cells)<br>Rain: 36.6 mm last 24 h, 299.4 mm in the 7 days before; 0 days since rain<br>Temp 0.1 &deg;C | humidity 98% | wind 1.9 m/s (forecast)<br>NDVI 0.79 (composite 2026-09-14) | fires within 50 km, 30 days: 0<br>Model v7 | inputs as of 2026-12-18T00:30Z
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_7ead3cef2963bb3b14e6a971c7e3c6a7 = L.circleMarker(
+                [52.5, -131.7],
+                {"bubblingMouseEvents": true, "color": "#a88b00", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ffe14d", "fillOpacity": 0.95, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3.2, "stroke": true, "weight": 0.7}
+            ).addTo(feature_group_ba7096361200129cd764365e5934973f);
+        
+    
+            circle_marker_7ead3cef2963bb3b14e6a971c7e3c6a7.bindTooltip(
+                `<div>
+                     <b>0.03%</b> chance a lightning fire follows (next 3 days, in the 3x3 cells around)<br>BC | lat 52.5, lon -131.7<hr style='margin:3px 0'>Lightning (last 24 h): 4 lit pixels, about n/a ground-like flashes (3x3 cells)<br>Rain: 32.9 mm last 24 h, 103.8 mm in the 7 days before; 0 days since rain<br>Temp 1.6 &deg;C | humidity 87% | wind 6.4 m/s (forecast)<br>NDVI 0.82 (composite 2026-09-14) | fires within 50 km, 30 days: 0<br>Model v7 | inputs as of 2026-12-18T00:30Z
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_100b781ce638f7091bed1672742b62e3 = L.circleMarker(
                 [52.5, -131.6],
                 {"bubblingMouseEvents": true, "color": "#a88b00", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ffe14d", "fillOpacity": 0.95, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3.2, "stroke": true, "weight": 0.7}
-            ).addTo(feature_group_1c45fe391d0ac5ec1f740d1a398e8322);
+            ).addTo(feature_group_ba7096361200129cd764365e5934973f);
         
     
-            circle_marker_fa88c8c9d78d9d12c6a6bcc45f6e4e6f.bindTooltip(
+            circle_marker_100b781ce638f7091bed1672742b62e3.bindTooltip(
                 `<div>
-                     <b>0.00%</b> chance a lightning fire follows (next 3 days, in the 3x3 cells around)<br>BC | lat 52.5, lon -131.6<hr style='margin:3px 0'>Lightning (last 24 h): 2 lit pixels, about n/a ground-like flashes (3x3 cells)<br>Rain: 29.3 mm last 24 h, 110.1 mm in the 7 days before; 0 days since rain<br>Temp 3.2 &deg;C | humidity 91% | wind 6.2 m/s (forecast)<br>NDVI 0.83 (composite 2026-09-14) | fires within 50 km, 30 days: 0<br>Model v7 | inputs as of 2026-12-17T20:20Z
+                     <b>0.01%</b> chance a lightning fire follows (next 3 days, in the 3x3 cells around)<br>BC | lat 52.5, lon -131.6<hr style='margin:3px 0'>Lightning (last 24 h): 2 lit pixels, about n/a ground-like flashes (3x3 cells)<br>Rain: 32.9 mm last 24 h, 103.8 mm in the 7 days before; 0 days since rain<br>Temp 2.5 &deg;C | humidity 85% | wind 5.8 m/s (forecast)<br>NDVI 0.83 (composite 2026-09-14) | fires within 50 km, 30 days: 0<br>Model v7 | inputs as of 2026-12-18T00:30Z
                  </div>`,
                 {
   "sticky": true,
@@ -446,15 +1598,15 @@ NDVI composite 2026-09-14 (monthly Colab file) | page built 2026-12-17 22:28 UTC
             );
         
     
-            var circle_marker_31e5bc368f4defa22ae71e9bf1f426ee = L.circleMarker(
+            var circle_marker_9465b2c112b82a4d4436262104a9c636 = L.circleMarker(
                 [52.5, -131.5],
                 {"bubblingMouseEvents": true, "color": "#a88b00", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ffe14d", "fillOpacity": 0.95, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3.2, "stroke": true, "weight": 0.7}
-            ).addTo(feature_group_1c45fe391d0ac5ec1f740d1a398e8322);
+            ).addTo(feature_group_ba7096361200129cd764365e5934973f);
         
     
-            circle_marker_31e5bc368f4defa22ae71e9bf1f426ee.bindTooltip(
+            circle_marker_9465b2c112b82a4d4436262104a9c636.bindTooltip(
                 `<div>
-                     <b>0.01%</b> chance a lightning fire follows (next 3 days, in the 3x3 cells around)<br>BC | lat 52.5, lon -131.5<hr style='margin:3px 0'>Lightning (last 24 h): 2 lit pixels, about n/a ground-like flashes (3x3 cells)<br>Rain: 18.8 mm last 24 h, 73.1 mm in the 7 days before; 0 days since rain<br>Temp 5.6 &deg;C | humidity 81% | wind 8.7 m/s (forecast)<br>NDVI 0.83 (composite 2026-09-14) | fires within 50 km, 30 days: 0<br>Model v7 | inputs as of 2026-12-17T20:20Z
+                     <b>0.01%</b> chance a lightning fire follows (next 3 days, in the 3x3 cells around)<br>BC | lat 52.5, lon -131.5<hr style='margin:3px 0'>Lightning (last 24 h): 2 lit pixels, about n/a ground-like flashes (3x3 cells)<br>Rain: 20.3 mm last 24 h, 68.3 mm in the 7 days before; 0 days since rain<br>Temp 4.7 &deg;C | humidity 79% | wind 7.8 m/s (forecast)<br>NDVI 0.83 (composite 2026-09-14) | fires within 50 km, 30 days: 0<br>Model v7 | inputs as of 2026-12-18T00:30Z
                  </div>`,
                 {
   "sticky": true,
@@ -462,15 +1614,559 @@ NDVI composite 2026-09-14 (monthly Colab file) | page built 2026-12-17 22:28 UTC
             );
         
     
-            var circle_marker_93745c0d91328996945090570d4fca95 = L.circleMarker(
-                [52.6, -131.6],
+            var circle_marker_cb8994f1ba885d55e4f3e5feb1d259b3 = L.circleMarker(
+                [52.5, -128.6],
                 {"bubblingMouseEvents": true, "color": "#a88b00", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ffe14d", "fillOpacity": 0.95, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3.2, "stroke": true, "weight": 0.7}
-            ).addTo(feature_group_1c45fe391d0ac5ec1f740d1a398e8322);
+            ).addTo(feature_group_ba7096361200129cd764365e5934973f);
         
     
-            circle_marker_93745c0d91328996945090570d4fca95.bindTooltip(
+            circle_marker_cb8994f1ba885d55e4f3e5feb1d259b3.bindTooltip(
                 `<div>
-                     <b>0.05%</b> chance a lightning fire follows (next 3 days, in the 3x3 cells around)<br>BC | lat 52.6, lon -131.6<hr style='margin:3px 0'>Lightning (last 24 h): 2 lit pixels, about n/a ground-like flashes (3x3 cells)<br>Rain: 20.3 mm last 24 h, 73.6 mm in the 7 days before; 0 days since rain<br>Temp 5.9 &deg;C | humidity 79% | wind 8.5 m/s (forecast)<br>NDVI 0.82 (composite 2026-09-14) | fires within 50 km, 30 days: 0<br>Model v7 | inputs as of 2026-12-17T20:20Z
+                     <b>0.00%</b> chance a lightning fire follows (next 3 days, in the 3x3 cells around)<br>BC | lat 52.5, lon -128.6<hr style='margin:3px 0'>Lightning (last 24 h): 5 lit pixels, about n/a ground-like flashes (3x3 cells)<br>Rain: 35.2 mm last 24 h, 156.6 mm in the 7 days before; 0 days since rain<br>Temp 2.5 &deg;C | humidity 94% | wind 2.6 m/s (forecast)<br>NDVI 0.75 (composite 2026-09-14) | fires within 50 km, 30 days: 0<br>Model v7 | inputs as of 2026-12-18T00:30Z
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_fdfca0b08983c6e394d8f7971179346d = L.circleMarker(
+                [52.5, -128.5],
+                {"bubblingMouseEvents": true, "color": "#a88b00", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ffe14d", "fillOpacity": 0.95, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3.2, "stroke": true, "weight": 0.7}
+            ).addTo(feature_group_ba7096361200129cd764365e5934973f);
+        
+    
+            circle_marker_fdfca0b08983c6e394d8f7971179346d.bindTooltip(
+                `<div>
+                     <b>0.03%</b> chance a lightning fire follows (next 3 days, in the 3x3 cells around)<br>BC | lat 52.5, lon -128.5<hr style='margin:3px 0'>Lightning (last 24 h): 6 lit pixels, about n/a ground-like flashes (3x3 cells)<br>Rain: 33.9 mm last 24 h, 154.5 mm in the 7 days before; 0 days since rain<br>Temp 4.0 &deg;C | humidity 85% | wind 3.5 m/s (forecast)<br>NDVI 0.78 (composite 2026-09-14) | fires within 50 km, 30 days: 0<br>Model v7 | inputs as of 2026-12-18T00:30Z
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_50c28d4eb2ba6fcad9303da2d92289d7 = L.circleMarker(
+                [52.5, -128.4],
+                {"bubblingMouseEvents": true, "color": "#a88b00", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ffe14d", "fillOpacity": 0.95, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3.2, "stroke": true, "weight": 0.7}
+            ).addTo(feature_group_ba7096361200129cd764365e5934973f);
+        
+    
+            circle_marker_50c28d4eb2ba6fcad9303da2d92289d7.bindTooltip(
+                `<div>
+                     <b>0.03%</b> chance a lightning fire follows (next 3 days, in the 3x3 cells around)<br>BC | lat 52.5, lon -128.4<hr style='margin:3px 0'>Lightning (last 24 h): 4 lit pixels, about n/a ground-like flashes (3x3 cells)<br>Rain: 28.0 mm last 24 h, 151.2 mm in the 7 days before; 0 days since rain<br>Temp 4.2 &deg;C | humidity 86% | wind 3.8 m/s (forecast)<br>NDVI 0.78 (composite 2026-09-14) | fires within 50 km, 30 days: 0<br>Model v7 | inputs as of 2026-12-18T00:30Z
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_c60719dba075217008edab9e9c63464b = L.circleMarker(
+                [52.5, -128.3],
+                {"bubblingMouseEvents": true, "color": "#a88b00", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ffe14d", "fillOpacity": 0.95, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3.2, "stroke": true, "weight": 0.7}
+            ).addTo(feature_group_ba7096361200129cd764365e5934973f);
+        
+    
+            circle_marker_c60719dba075217008edab9e9c63464b.bindTooltip(
+                `<div>
+                     <b>0.00%</b> chance a lightning fire follows (next 3 days, in the 3x3 cells around)<br>BC | lat 52.5, lon -128.3<hr style='margin:3px 0'>Lightning (last 24 h): 2 lit pixels, about n/a ground-like flashes (3x3 cells)<br>Rain: 27.9 mm last 24 h, 157.2 mm in the 7 days before; 0 days since rain<br>Temp 3.6 &deg;C | humidity 89% | wind 3.3 m/s (forecast)<br>NDVI 0.77 (composite 2026-09-14) | fires within 50 km, 30 days: 0<br>Model v7 | inputs as of 2026-12-18T00:30Z
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_8bffcda17eaa44fa27dba6ce5f93c205 = L.circleMarker(
+                [52.6, -131.9],
+                {"bubblingMouseEvents": true, "color": "#a88b00", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ffe14d", "fillOpacity": 0.95, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3.2, "stroke": true, "weight": 0.7}
+            ).addTo(feature_group_ba7096361200129cd764365e5934973f);
+        
+    
+            circle_marker_8bffcda17eaa44fa27dba6ce5f93c205.bindTooltip(
+                `<div>
+                     <b>0.04%</b> chance a lightning fire follows (next 3 days, in the 3x3 cells around)<br>BC | lat 52.6, lon -131.9<hr style='margin:3px 0'>Lightning (last 24 h): 4 lit pixels, about n/a ground-like flashes (3x3 cells)<br>Rain: 51.2 mm last 24 h, 147.3 mm in the 7 days before; 0 days since rain<br>Temp 5.4 &deg;C | humidity 74% | wind 11.2 m/s (forecast)<br>NDVI 0.79 (composite 2026-09-14) | fires within 50 km, 30 days: 0<br>Model v7 | inputs as of 2026-12-18T00:30Z
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_678c372143215068f5c70f3b551ad4eb = L.circleMarker(
+                [52.6, -131.8],
+                {"bubblingMouseEvents": true, "color": "#a88b00", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ffe14d", "fillOpacity": 0.95, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3.2, "stroke": true, "weight": 0.7}
+            ).addTo(feature_group_ba7096361200129cd764365e5934973f);
+        
+    
+            circle_marker_678c372143215068f5c70f3b551ad4eb.bindTooltip(
+                `<div>
+                     <b>0.03%</b> chance a lightning fire follows (next 3 days, in the 3x3 cells around)<br>BC | lat 52.6, lon -131.8<hr style='margin:3px 0'>Lightning (last 24 h): 4 lit pixels, about n/a ground-like flashes (3x3 cells)<br>Rain: 50.4 mm last 24 h, 148.7 mm in the 7 days before; 0 days since rain<br>Temp 1.1 &deg;C | humidity 88% | wind 5.8 m/s (forecast)<br>NDVI 0.79 (composite 2026-09-14) | fires within 50 km, 30 days: 0<br>Model v7 | inputs as of 2026-12-18T00:30Z
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_ac40db37fb59bf1d4f01569001c56082 = L.circleMarker(
+                [52.6, -131.7],
+                {"bubblingMouseEvents": true, "color": "#a88b00", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ffe14d", "fillOpacity": 0.95, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3.2, "stroke": true, "weight": 0.7}
+            ).addTo(feature_group_ba7096361200129cd764365e5934973f);
+        
+    
+            circle_marker_ac40db37fb59bf1d4f01569001c56082.bindTooltip(
+                `<div>
+                     <b>0.03%</b> chance a lightning fire follows (next 3 days, in the 3x3 cells around)<br>BC | lat 52.6, lon -131.7<hr style='margin:3px 0'>Lightning (last 24 h): 2 lit pixels, about n/a ground-like flashes (3x3 cells)<br>Rain: 38.3 mm last 24 h, 112.6 mm in the 7 days before; 0 days since rain<br>Temp 2.1 &deg;C | humidity 83% | wind 4.7 m/s (forecast)<br>NDVI 0.82 (composite 2026-09-14) | fires within 50 km, 30 days: 0<br>Model v7 | inputs as of 2026-12-18T00:30Z
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_2ced03bd76bf4b21a32e1e0a70b9f8b2 = L.circleMarker(
+                [52.6, -131.6],
+                {"bubblingMouseEvents": true, "color": "#a88b00", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ffe14d", "fillOpacity": 0.95, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3.2, "stroke": true, "weight": 0.7}
+            ).addTo(feature_group_ba7096361200129cd764365e5934973f);
+        
+    
+            circle_marker_2ced03bd76bf4b21a32e1e0a70b9f8b2.bindTooltip(
+                `<div>
+                     <b>0.07%</b> chance a lightning fire follows (next 3 days, in the 3x3 cells around)<br>BC | lat 52.6, lon -131.6<hr style='margin:3px 0'>Lightning (last 24 h): 2 lit pixels, about n/a ground-like flashes (3x3 cells)<br>Rain: 21.6 mm last 24 h, 68.7 mm in the 7 days before; 0 days since rain<br>Temp 5.6 &deg;C | humidity 72% | wind 7.6 m/s (forecast)<br>NDVI 0.82 (composite 2026-09-14) | fires within 50 km, 30 days: 0<br>Model v7 | inputs as of 2026-12-18T00:30Z
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_256f7a02c353ca3f7a30a2ef48c240b9 = L.circleMarker(
+                [52.7, -128.9],
+                {"bubblingMouseEvents": true, "color": "#a88b00", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ffe14d", "fillOpacity": 0.95, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3.2, "stroke": true, "weight": 0.7}
+            ).addTo(feature_group_ba7096361200129cd764365e5934973f);
+        
+    
+            circle_marker_256f7a02c353ca3f7a30a2ef48c240b9.bindTooltip(
+                `<div>
+                     <b>0.00%</b> chance a lightning fire follows (next 3 days, in the 3x3 cells around)<br>BC | lat 52.7, lon -128.9<hr style='margin:3px 0'>Lightning (last 24 h): 4 lit pixels, about n/a ground-like flashes (3x3 cells)<br>Rain: 62.4 mm last 24 h, 189.6 mm in the 7 days before; 0 days since rain<br>Temp 1.5 &deg;C | humidity 95% | wind 2.4 m/s (forecast)<br>NDVI 0.77 (composite 2026-09-14) | fires within 50 km, 30 days: 0<br>Model v7 | inputs as of 2026-12-18T00:30Z
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_05cf9ca40f7378aaaa54fa526841fc7a = L.circleMarker(
+                [52.7, -128.8],
+                {"bubblingMouseEvents": true, "color": "#a88b00", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ffe14d", "fillOpacity": 0.95, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3.2, "stroke": true, "weight": 0.7}
+            ).addTo(feature_group_ba7096361200129cd764365e5934973f);
+        
+    
+            circle_marker_05cf9ca40f7378aaaa54fa526841fc7a.bindTooltip(
+                `<div>
+                     <b>0.00%</b> chance a lightning fire follows (next 3 days, in the 3x3 cells around)<br>BC | lat 52.7, lon -128.8<hr style='margin:3px 0'>Lightning (last 24 h): 4 lit pixels, about n/a ground-like flashes (3x3 cells)<br>Rain: 58.1 mm last 24 h, 182.2 mm in the 7 days before; 0 days since rain<br>Temp 3.9 &deg;C | humidity 87% | wind 3.9 m/s (forecast)<br>NDVI 0.77 (composite 2026-09-14) | fires within 50 km, 30 days: 0<br>Model v7 | inputs as of 2026-12-18T00:30Z
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_750a54b7263c24d0b78edfcda7089448 = L.circleMarker(
+                [52.7, -128.7],
+                {"bubblingMouseEvents": true, "color": "#a88b00", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ffe14d", "fillOpacity": 0.95, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3.2, "stroke": true, "weight": 0.7}
+            ).addTo(feature_group_ba7096361200129cd764365e5934973f);
+        
+    
+            circle_marker_750a54b7263c24d0b78edfcda7089448.bindTooltip(
+                `<div>
+                     <b>0.02%</b> chance a lightning fire follows (next 3 days, in the 3x3 cells around)<br>BC | lat 52.7, lon -128.7<hr style='margin:3px 0'>Lightning (last 24 h): 4 lit pixels, about n/a ground-like flashes (3x3 cells)<br>Rain: 58.1 mm last 24 h, 182.2 mm in the 7 days before; 0 days since rain<br>Temp 2.8 &deg;C | humidity 91% | wind 3.4 m/s (forecast)<br>NDVI 0.80 (composite 2026-09-14) | fires within 50 km, 30 days: 0<br>Model v7 | inputs as of 2026-12-18T00:30Z
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_57df7316367493e7409896fc7dec63da = L.circleMarker(
+                [52.8, -128.9],
+                {"bubblingMouseEvents": true, "color": "#a88b00", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ffe14d", "fillOpacity": 0.95, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3.2, "stroke": true, "weight": 0.7}
+            ).addTo(feature_group_ba7096361200129cd764365e5934973f);
+        
+    
+            circle_marker_57df7316367493e7409896fc7dec63da.bindTooltip(
+                `<div>
+                     <b>0.00%</b> chance a lightning fire follows (next 3 days, in the 3x3 cells around)<br>BC | lat 52.8, lon -128.9<hr style='margin:3px 0'>Lightning (last 24 h): 4 lit pixels, about n/a ground-like flashes (3x3 cells)<br>Rain: 55.0 mm last 24 h, 173.2 mm in the 7 days before; 0 days since rain<br>Temp 1.1 &deg;C | humidity 95% | wind 2.0 m/s (forecast)<br>NDVI 0.79 (composite 2026-09-14) | fires within 50 km, 30 days: 0<br>Model v7 | inputs as of 2026-12-18T00:30Z
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_34fd3d8ffc452320e76ad6aef49c2a93 = L.circleMarker(
+                [52.8, -128.8],
+                {"bubblingMouseEvents": true, "color": "#a88b00", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ffe14d", "fillOpacity": 0.95, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3.2, "stroke": true, "weight": 0.7}
+            ).addTo(feature_group_ba7096361200129cd764365e5934973f);
+        
+    
+            circle_marker_34fd3d8ffc452320e76ad6aef49c2a93.bindTooltip(
+                `<div>
+                     <b>0.02%</b> chance a lightning fire follows (next 3 days, in the 3x3 cells around)<br>BC | lat 52.8, lon -128.8<hr style='margin:3px 0'>Lightning (last 24 h): 4 lit pixels, about n/a ground-like flashes (3x3 cells)<br>Rain: 52.7 mm last 24 h, 164.4 mm in the 7 days before; 0 days since rain<br>Temp 1.5 &deg;C | humidity 95% | wind 1.9 m/s (forecast)<br>NDVI 0.79 (composite 2026-09-14) | fires within 50 km, 30 days: 0<br>Model v7 | inputs as of 2026-12-18T00:30Z
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_b3504d63ac7998f042f752445921b060 = L.circleMarker(
+                [52.8, -128.7],
+                {"bubblingMouseEvents": true, "color": "#a88b00", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ffe14d", "fillOpacity": 0.95, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3.2, "stroke": true, "weight": 0.7}
+            ).addTo(feature_group_ba7096361200129cd764365e5934973f);
+        
+    
+            circle_marker_b3504d63ac7998f042f752445921b060.bindTooltip(
+                `<div>
+                     <b>0.00%</b> chance a lightning fire follows (next 3 days, in the 3x3 cells around)<br>BC | lat 52.8, lon -128.7<hr style='margin:3px 0'>Lightning (last 24 h): 4 lit pixels, about n/a ground-like flashes (3x3 cells)<br>Rain: 52.6 mm last 24 h, 159.8 mm in the 7 days before; 0 days since rain<br>Temp 1.2 &deg;C | humidity 95% | wind 2.0 m/s (forecast)<br>NDVI 0.80 (composite 2026-09-14) | fires within 50 km, 30 days: 0<br>Model v7 | inputs as of 2026-12-18T00:30Z
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_da90282b01c1ae942ce48ec611974ece = L.circleMarker(
+                [52.9, -128.9],
+                {"bubblingMouseEvents": true, "color": "#a88b00", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ffe14d", "fillOpacity": 0.95, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3.2, "stroke": true, "weight": 0.7}
+            ).addTo(feature_group_ba7096361200129cd764365e5934973f);
+        
+    
+            circle_marker_da90282b01c1ae942ce48ec611974ece.bindTooltip(
+                `<div>
+                     <b>0.00%</b> chance a lightning fire follows (next 3 days, in the 3x3 cells around)<br>BC | lat 52.9, lon -128.9<hr style='margin:3px 0'>Lightning (last 24 h): 2 lit pixels, about n/a ground-like flashes (3x3 cells)<br>Rain: 46.6 mm last 24 h, 156.4 mm in the 7 days before; 0 days since rain<br>Temp 1.4 &deg;C | humidity 94% | wind 2.1 m/s (forecast)<br>NDVI 0.80 (composite 2026-09-14) | fires within 50 km, 30 days: 0<br>Model v7 | inputs as of 2026-12-18T00:30Z
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_7f5092f05cc5f9e35e07fa919c41bcf9 = L.circleMarker(
+                [52.9, -128.8],
+                {"bubblingMouseEvents": true, "color": "#a88b00", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ffe14d", "fillOpacity": 0.95, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3.2, "stroke": true, "weight": 0.7}
+            ).addTo(feature_group_ba7096361200129cd764365e5934973f);
+        
+    
+            circle_marker_7f5092f05cc5f9e35e07fa919c41bcf9.bindTooltip(
+                `<div>
+                     <b>0.01%</b> chance a lightning fire follows (next 3 days, in the 3x3 cells around)<br>BC | lat 52.9, lon -128.8<hr style='margin:3px 0'>Lightning (last 24 h): 2 lit pixels, about n/a ground-like flashes (3x3 cells)<br>Rain: 46.6 mm last 24 h, 156.4 mm in the 7 days before; 0 days since rain<br>Temp -0.3 &deg;C | humidity 97% | wind 2.0 m/s (forecast)<br>NDVI 0.79 (composite 2026-09-14) | fires within 50 km, 30 days: 0<br>Model v7 | inputs as of 2026-12-18T00:30Z
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_ca79cc3448f153f29bbe80c0a3282ecf = L.circleMarker(
+                [53.1, -129.7],
+                {"bubblingMouseEvents": true, "color": "#a88b00", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ffe14d", "fillOpacity": 0.95, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3.2, "stroke": true, "weight": 0.7}
+            ).addTo(feature_group_ba7096361200129cd764365e5934973f);
+        
+    
+            circle_marker_ca79cc3448f153f29bbe80c0a3282ecf.bindTooltip(
+                `<div>
+                     <b>0.00%</b> chance a lightning fire follows (next 3 days, in the 3x3 cells around)<br>BC | lat 53.1, lon -129.7<hr style='margin:3px 0'>Lightning (last 24 h): 4 lit pixels, about n/a ground-like flashes (3x3 cells)<br>Rain: 60.1 mm last 24 h, 146.8 mm in the 7 days before; 0 days since rain<br>Temp 4.5 &deg;C | humidity 82% | wind 6.2 m/s (forecast)<br>NDVI 0.75 (composite 2026-09-14) | fires within 50 km, 30 days: 0<br>Model v7 | inputs as of 2026-12-18T00:30Z
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_e1ac1bde27ff9aa8ab86cc5b8b63bddc = L.circleMarker(
+                [53.2, -129.9],
+                {"bubblingMouseEvents": true, "color": "#a88b00", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ffe14d", "fillOpacity": 0.95, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3.2, "stroke": true, "weight": 0.7}
+            ).addTo(feature_group_ba7096361200129cd764365e5934973f);
+        
+    
+            circle_marker_e1ac1bde27ff9aa8ab86cc5b8b63bddc.bindTooltip(
+                `<div>
+                     <b>0.00%</b> chance a lightning fire follows (next 3 days, in the 3x3 cells around)<br>BC | lat 53.2, lon -129.9<hr style='margin:3px 0'>Lightning (last 24 h): 1 lit pixels, about n/a ground-like flashes (3x3 cells)<br>Rain: 54.2 mm last 24 h, 163.9 mm in the 7 days before; 0 days since rain<br>Temp 4.3 &deg;C | humidity 84% | wind 4.9 m/s (forecast)<br>NDVI 0.76 (composite 2026-09-14) | fires within 50 km, 30 days: 0<br>Model v7 | inputs as of 2026-12-18T00:30Z
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_df26dd80ace410cd34635fbfb33d2bba = L.circleMarker(
+                [53.2, -129.8],
+                {"bubblingMouseEvents": true, "color": "#a88b00", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ffe14d", "fillOpacity": 0.95, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3.2, "stroke": true, "weight": 0.7}
+            ).addTo(feature_group_ba7096361200129cd764365e5934973f);
+        
+    
+            circle_marker_df26dd80ace410cd34635fbfb33d2bba.bindTooltip(
+                `<div>
+                     <b>0.00%</b> chance a lightning fire follows (next 3 days, in the 3x3 cells around)<br>BC | lat 53.2, lon -129.8<hr style='margin:3px 0'>Lightning (last 24 h): 4 lit pixels, about n/a ground-like flashes (3x3 cells)<br>Rain: 67.5 mm last 24 h, 162.0 mm in the 7 days before; 0 days since rain<br>Temp 4.2 &deg;C | humidity 85% | wind 5.1 m/s (forecast)<br>NDVI 0.76 (composite 2026-09-14) | fires within 50 km, 30 days: 0<br>Model v7 | inputs as of 2026-12-18T00:30Z
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_994855d8d9afee36009590842252a3f0 = L.circleMarker(
+                [53.3, -129.9],
+                {"bubblingMouseEvents": true, "color": "#a88b00", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ffe14d", "fillOpacity": 0.95, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3.2, "stroke": true, "weight": 0.7}
+            ).addTo(feature_group_ba7096361200129cd764365e5934973f);
+        
+    
+            circle_marker_994855d8d9afee36009590842252a3f0.bindTooltip(
+                `<div>
+                     <b>0.00%</b> chance a lightning fire follows (next 3 days, in the 3x3 cells around)<br>BC | lat 53.3, lon -129.9<hr style='margin:3px 0'>Lightning (last 24 h): 1 lit pixels, about n/a ground-like flashes (3x3 cells)<br>Rain: 58.2 mm last 24 h, 163.6 mm in the 7 days before; 0 days since rain<br>Temp 2.6 &deg;C | humidity 91% | wind 3.2 m/s (forecast)<br>NDVI 0.73 (composite 2026-09-14) | fires within 50 km, 30 days: 0<br>Model v7 | inputs as of 2026-12-18T00:30Z
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_3566ae73fcef6c7b1e65f0dc3e18e05e = L.circleMarker(
+                [53.3, -129.6],
+                {"bubblingMouseEvents": true, "color": "#a88b00", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ffe14d", "fillOpacity": 0.95, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3.2, "stroke": true, "weight": 0.7}
+            ).addTo(feature_group_ba7096361200129cd764365e5934973f);
+        
+    
+            circle_marker_3566ae73fcef6c7b1e65f0dc3e18e05e.bindTooltip(
+                `<div>
+                     <b>0.00%</b> chance a lightning fire follows (next 3 days, in the 3x3 cells around)<br>BC | lat 53.3, lon -129.6<hr style='margin:3px 0'>Lightning (last 24 h): 3 lit pixels, about n/a ground-like flashes (3x3 cells)<br>Rain: 79.2 mm last 24 h, 158.6 mm in the 7 days before; 0 days since rain<br>Temp 2.8 &deg;C | humidity 92% | wind 4.7 m/s (forecast)<br>NDVI 0.82 (composite 2026-09-14) | fires within 50 km, 30 days: 0<br>Model v7 | inputs as of 2026-12-18T00:30Z
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_80f4e848b4e64587d8e32bda93fd543a = L.circleMarker(
+                [53.4, -129.5],
+                {"bubblingMouseEvents": true, "color": "#a88b00", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ffe14d", "fillOpacity": 0.95, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3.2, "stroke": true, "weight": 0.7}
+            ).addTo(feature_group_ba7096361200129cd764365e5934973f);
+        
+    
+            circle_marker_80f4e848b4e64587d8e32bda93fd543a.bindTooltip(
+                `<div>
+                     <b>0.00%</b> chance a lightning fire follows (next 3 days, in the 3x3 cells around)<br>BC | lat 53.4, lon -129.5<hr style='margin:3px 0'>Lightning (last 24 h): 3 lit pixels, about n/a ground-like flashes (3x3 cells)<br>Rain: 75.6 mm last 24 h, 140.5 mm in the 7 days before; 0 days since rain<br>Temp 3.2 &deg;C | humidity 89% | wind 3.2 m/s (forecast)<br>NDVI 0.83 (composite 2026-09-14) | fires within 50 km, 30 days: 0<br>Model v7 | inputs as of 2026-12-18T00:30Z
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_6cb2be847e9828918c5f9274289d89e1 = L.circleMarker(
+                [53.4, -129.3],
+                {"bubblingMouseEvents": true, "color": "#a88b00", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ffe14d", "fillOpacity": 0.95, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3.2, "stroke": true, "weight": 0.7}
+            ).addTo(feature_group_ba7096361200129cd764365e5934973f);
+        
+    
+            circle_marker_6cb2be847e9828918c5f9274289d89e1.bindTooltip(
+                `<div>
+                     <b>0.02%</b> chance a lightning fire follows (next 3 days, in the 3x3 cells around)<br>BC | lat 53.4, lon -129.3<hr style='margin:3px 0'>Lightning (last 24 h): 3 lit pixels, about n/a ground-like flashes (3x3 cells)<br>Rain: 43.6 mm last 24 h, 140.8 mm in the 7 days before; 0 days since rain<br>Temp 1.8 &deg;C | humidity 95% | wind 2.3 m/s (forecast)<br>NDVI 0.78 (composite 2026-09-14) | fires within 50 km, 30 days: 0<br>Model v7 | inputs as of 2026-12-18T00:30Z
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_71b6954838515df8114dccbbd9cd0a2c = L.circleMarker(
+                [53.5, -129.4],
+                {"bubblingMouseEvents": true, "color": "#a88b00", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ffe14d", "fillOpacity": 0.95, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3.2, "stroke": true, "weight": 0.7}
+            ).addTo(feature_group_ba7096361200129cd764365e5934973f);
+        
+    
+            circle_marker_71b6954838515df8114dccbbd9cd0a2c.bindTooltip(
+                `<div>
+                     <b>0.03%</b> chance a lightning fire follows (next 3 days, in the 3x3 cells around)<br>BC | lat 53.5, lon -129.4<hr style='margin:3px 0'>Lightning (last 24 h): 3 lit pixels, about n/a ground-like flashes (3x3 cells)<br>Rain: 60.4 mm last 24 h, 115.7 mm in the 7 days before; 0 days since rain<br>Temp 0.9 &deg;C | humidity 94% | wind 2.0 m/s (forecast)<br>NDVI 0.80 (composite 2026-09-14) | fires within 50 km, 30 days: 0<br>Model v7 | inputs as of 2026-12-18T00:30Z
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_8a5b25c8874cad6b45db2f7ac9ba1134 = L.circleMarker(
+                [53.5, -129.3],
+                {"bubblingMouseEvents": true, "color": "#a88b00", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ffe14d", "fillOpacity": 0.95, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3.2, "stroke": true, "weight": 0.7}
+            ).addTo(feature_group_ba7096361200129cd764365e5934973f);
+        
+    
+            circle_marker_8a5b25c8874cad6b45db2f7ac9ba1134.bindTooltip(
+                `<div>
+                     <b>0.01%</b> chance a lightning fire follows (next 3 days, in the 3x3 cells around)<br>BC | lat 53.5, lon -129.3<hr style='margin:3px 0'>Lightning (last 24 h): 3 lit pixels, about n/a ground-like flashes (3x3 cells)<br>Rain: 50.8 mm last 24 h, 133.2 mm in the 7 days before; 0 days since rain<br>Temp 1.4 &deg;C | humidity 97% | wind 1.7 m/s (forecast)<br>NDVI 0.77 (composite 2026-09-14) | fires within 50 km, 30 days: 0<br>Model v7 | inputs as of 2026-12-18T00:30Z
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_1274ea28156095d9010e7a85db7696c8 = L.circleMarker(
+                [53.6, -129.5],
+                {"bubblingMouseEvents": true, "color": "#a88b00", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ffe14d", "fillOpacity": 0.95, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3.2, "stroke": true, "weight": 0.7}
+            ).addTo(feature_group_ba7096361200129cd764365e5934973f);
+        
+    
+            circle_marker_1274ea28156095d9010e7a85db7696c8.bindTooltip(
+                `<div>
+                     <b>0.00%</b> chance a lightning fire follows (next 3 days, in the 3x3 cells around)<br>BC | lat 53.6, lon -129.5<hr style='margin:3px 0'>Lightning (last 24 h): 3 lit pixels, about n/a ground-like flashes (3x3 cells)<br>Rain: 57.4 mm last 24 h, 106.5 mm in the 7 days before; 0 days since rain<br>Temp 0.5 &deg;C | humidity 97% | wind 0.9 m/s (forecast)<br>NDVI 0.74 (composite 2026-09-14) | fires within 50 km, 30 days: 0<br>Model v7 | inputs as of 2026-12-18T00:30Z
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_fc51675a724395ca5338dc7ee04ac07e = L.circleMarker(
+                [53.6, -129.4],
+                {"bubblingMouseEvents": true, "color": "#a88b00", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ffe14d", "fillOpacity": 0.95, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3.2, "stroke": true, "weight": 0.7}
+            ).addTo(feature_group_ba7096361200129cd764365e5934973f);
+        
+    
+            circle_marker_fc51675a724395ca5338dc7ee04ac07e.bindTooltip(
+                `<div>
+                     <b>0.00%</b> chance a lightning fire follows (next 3 days, in the 3x3 cells around)<br>BC | lat 53.6, lon -129.4<hr style='margin:3px 0'>Lightning (last 24 h): 3 lit pixels, about n/a ground-like flashes (3x3 cells)<br>Rain: 57.0 mm last 24 h, 114.3 mm in the 7 days before; 0 days since rain<br>Temp -0.6 &deg;C | humidity 97% | wind 1.8 m/s (forecast)<br>NDVI 0.75 (composite 2026-09-14) | fires within 50 km, 30 days: 0<br>Model v7 | inputs as of 2026-12-18T00:30Z
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_8d29e5a742a5730c850a71b23fa96cc6 = L.circleMarker(
+                [53.6, -129.3],
+                {"bubblingMouseEvents": true, "color": "#a88b00", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ffe14d", "fillOpacity": 0.95, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3.2, "stroke": true, "weight": 0.7}
+            ).addTo(feature_group_ba7096361200129cd764365e5934973f);
+        
+    
+            circle_marker_8d29e5a742a5730c850a71b23fa96cc6.bindTooltip(
+                `<div>
+                     <b>0.00%</b> chance a lightning fire follows (next 3 days, in the 3x3 cells around)<br>BC | lat 53.6, lon -129.3<hr style='margin:3px 0'>Lightning (last 24 h): 3 lit pixels, about n/a ground-like flashes (3x3 cells)<br>Rain: 52.3 mm last 24 h, 115.4 mm in the 7 days before; 0 days since rain<br>Temp -0.2 &deg;C | humidity 97% | wind 1.7 m/s (forecast)<br>NDVI 0.75 (composite 2026-09-14) | fires within 50 km, 30 days: 0<br>Model v7 | inputs as of 2026-12-18T00:30Z
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_8ef2f2cd4324508c64550df31cbfbcfb = L.circleMarker(
+                [53.7, -130.2],
+                {"bubblingMouseEvents": true, "color": "#a88b00", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ffe14d", "fillOpacity": 0.95, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3.2, "stroke": true, "weight": 0.7}
+            ).addTo(feature_group_ba7096361200129cd764365e5934973f);
+        
+    
+            circle_marker_8ef2f2cd4324508c64550df31cbfbcfb.bindTooltip(
+                `<div>
+                     <b>0.00%</b> chance a lightning fire follows (next 3 days, in the 3x3 cells around)<br>BC | lat 53.7, lon -130.2<hr style='margin:3px 0'>Lightning (last 24 h): 1 lit pixels, about n/a ground-like flashes (3x3 cells)<br>Rain: 42.1 mm last 24 h, 66.0 mm in the 7 days before; 0 days since rain<br>Temp 2.4 &deg;C | humidity 93% | wind 2.1 m/s (forecast)<br>NDVI 0.76 (composite 2026-09-14) | fires within 50 km, 30 days: 0<br>Model v7 | inputs as of 2026-12-18T00:30Z
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_3f97d11a46db655e8a7c919c07e0f30f = L.circleMarker(
+                [53.7, -130.0],
+                {"bubblingMouseEvents": true, "color": "#a88b00", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ffe14d", "fillOpacity": 0.95, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3.2, "stroke": true, "weight": 0.7}
+            ).addTo(feature_group_ba7096361200129cd764365e5934973f);
+        
+    
+            circle_marker_3f97d11a46db655e8a7c919c07e0f30f.bindTooltip(
+                `<div>
+                     <b>0.00%</b> chance a lightning fire follows (next 3 days, in the 3x3 cells around)<br>BC | lat 53.7, lon -130.0<hr style='margin:3px 0'>Lightning (last 24 h): 1 lit pixels, about n/a ground-like flashes (3x3 cells)<br>Rain: 46.8 mm last 24 h, 64.7 mm in the 7 days before; 0 days since rain<br>Temp 0.7 &deg;C | humidity 94% | wind 2.2 m/s (forecast)<br>NDVI 0.78 (composite 2026-09-14) | fires within 50 km, 30 days: 0<br>Model v7 | inputs as of 2026-12-18T00:30Z
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_d647886e2c46b094a2b81b73c2a2578d = L.circleMarker(
+                [53.8, -130.2],
+                {"bubblingMouseEvents": true, "color": "#a88b00", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ffe14d", "fillOpacity": 0.95, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3.2, "stroke": true, "weight": 0.7}
+            ).addTo(feature_group_ba7096361200129cd764365e5934973f);
+        
+    
+            circle_marker_d647886e2c46b094a2b81b73c2a2578d.bindTooltip(
+                `<div>
+                     <b>0.03%</b> chance a lightning fire follows (next 3 days, in the 3x3 cells around)<br>BC | lat 53.8, lon -130.2<hr style='margin:3px 0'>Lightning (last 24 h): 1 lit pixels, about n/a ground-like flashes (3x3 cells)<br>Rain: 34.8 mm last 24 h, 49.5 mm in the 7 days before; 0 days since rain<br>Temp 1.1 &deg;C | humidity 95% | wind 2.4 m/s (forecast)<br>NDVI 0.76 (composite 2026-09-14) | fires within 50 km, 30 days: 0<br>Model v7 | inputs as of 2026-12-18T00:30Z
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_6f2f2b57ee7301f31a73331a97a36a20 = L.circleMarker(
+                [53.8, -130.1],
+                {"bubblingMouseEvents": true, "color": "#a88b00", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ffe14d", "fillOpacity": 0.95, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3.2, "stroke": true, "weight": 0.7}
+            ).addTo(feature_group_ba7096361200129cd764365e5934973f);
+        
+    
+            circle_marker_6f2f2b57ee7301f31a73331a97a36a20.bindTooltip(
+                `<div>
+                     <b>0.00%</b> chance a lightning fire follows (next 3 days, in the 3x3 cells around)<br>BC | lat 53.8, lon -130.1<hr style='margin:3px 0'>Lightning (last 24 h): 1 lit pixels, about n/a ground-like flashes (3x3 cells)<br>Rain: 34.9 mm last 24 h, 50.6 mm in the 7 days before; 0 days since rain<br>Temp 0.5 &deg;C | humidity 95% | wind 2.5 m/s (forecast)<br>NDVI 0.76 (composite 2026-09-14) | fires within 50 km, 30 days: 0<br>Model v7 | inputs as of 2026-12-18T00:30Z
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_bde962c6822591aaa89027636c76b5ba = L.circleMarker(
+                [53.8, -130.0],
+                {"bubblingMouseEvents": true, "color": "#a88b00", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ffe14d", "fillOpacity": 0.95, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3.2, "stroke": true, "weight": 0.7}
+            ).addTo(feature_group_ba7096361200129cd764365e5934973f);
+        
+    
+            circle_marker_bde962c6822591aaa89027636c76b5ba.bindTooltip(
+                `<div>
+                     <b>0.03%</b> chance a lightning fire follows (next 3 days, in the 3x3 cells around)<br>BC | lat 53.8, lon -130.0<hr style='margin:3px 0'>Lightning (last 24 h): 1 lit pixels, about n/a ground-like flashes (3x3 cells)<br>Rain: 35.4 mm last 24 h, 57.2 mm in the 7 days before; 0 days since rain<br>Temp 1.3 &deg;C | humidity 93% | wind 1.8 m/s (forecast)<br>NDVI 0.73 (composite 2026-09-14) | fires within 50 km, 30 days: 0<br>Model v7 | inputs as of 2026-12-18T00:30Z
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_b19b7510a92051814366eae6e5568d9a = L.circleMarker(
+                [53.9, -130.2],
+                {"bubblingMouseEvents": true, "color": "#a88b00", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ffe14d", "fillOpacity": 0.95, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3.2, "stroke": true, "weight": 0.7}
+            ).addTo(feature_group_ba7096361200129cd764365e5934973f);
+        
+    
+            circle_marker_b19b7510a92051814366eae6e5568d9a.bindTooltip(
+                `<div>
+                     <b>0.03%</b> chance a lightning fire follows (next 3 days, in the 3x3 cells around)<br>BC | lat 53.9, lon -130.2<hr style='margin:3px 0'>Lightning (last 24 h): 1 lit pixels, about n/a ground-like flashes (3x3 cells)<br>Rain: 22.4 mm last 24 h, 35.1 mm in the 7 days before; 1 days since rain<br>Temp 2.2 &deg;C | humidity 89% | wind 4.1 m/s (forecast)<br>NDVI 0.74 (composite 2026-09-14) | fires within 50 km, 30 days: 0<br>Model v7 | inputs as of 2026-12-18T00:30Z
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_7b78f2717ea9ef71cde55d74675bf12b = L.circleMarker(
+                [53.9, -130.0],
+                {"bubblingMouseEvents": true, "color": "#a88b00", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ffe14d", "fillOpacity": 0.95, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3.2, "stroke": true, "weight": 0.7}
+            ).addTo(feature_group_ba7096361200129cd764365e5934973f);
+        
+    
+            circle_marker_7b78f2717ea9ef71cde55d74675bf12b.bindTooltip(
+                `<div>
+                     <b>0.02%</b> chance a lightning fire follows (next 3 days, in the 3x3 cells around)<br>BC | lat 53.9, lon -130.0<hr style='margin:3px 0'>Lightning (last 24 h): 1 lit pixels, about n/a ground-like flashes (3x3 cells)<br>Rain: 25.5 mm last 24 h, 49.8 mm in the 7 days before; 0 days since rain<br>Temp 2.5 &deg;C | humidity 92% | wind 2.1 m/s (forecast)<br>NDVI 0.72 (composite 2026-09-14) | fires within 50 km, 30 days: 0<br>Model v7 | inputs as of 2026-12-18T00:30Z
                  </div>`,
                 {
   "sticky": true,
