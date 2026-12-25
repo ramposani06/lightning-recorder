@@ -1,19 +1,19 @@
 {
- "built_utc": "2026-12-25T11:04Z",
+ "built_utc": "2026-12-25T18:59Z",
  "overall": "CHECK",
  "rows": [
   {
    "input": "Rain (24 h + 7 days)",
    "source": "Environment Canada RDPA 6-hour analysis",
-   "updated": "2026-12-25T06:00Z",
+   "updated": "2026-12-25T12:00Z",
    "filled": "100.0%",
    "status": "OK",
-   "note": "newest slice 5 h old"
+   "note": "newest slice 7 h old"
   },
   {
    "input": "Temperature, humidity, wind",
    "source": "Environment Canada HRDPS forecast (next 24 h)",
-   "updated": "2026-12-25T11:00Z",
+   "updated": "2026-12-25T18:00Z",
    "filled": "100.0%",
    "status": "OK",
    "note": "forecast, not the daily mean used in training"
@@ -29,7 +29,7 @@
   {
    "input": "Recent fires (50 km, 30 days)",
    "source": "CWFIS",
-   "updated": "2026-12-25 11:04Z",
+   "updated": "2026-12-25 18:59Z",
    "filled": "100.0%",
    "status": "CHECK",
    "note": "OLD (CWFIS was unreachable)"
@@ -37,10 +37,10 @@
   {
    "input": "Lightning (15-day memory)",
    "source": "Recorded from Environment Canada (ground + cloud)",
-   "updated": "2026-12-25 10:30Z",
-   "filled": "26.7%",
+   "updated": "2026-12-25 17:40Z",
+   "filled": "20.0%",
    "status": "CHECK",
-   "note": "4 of 15 days recorded; newest step 0.6 h old; scale: fixed 0.35"
+   "note": "3 of 15 days recorded; newest step 1.3 h old; scale: fixed 0.35"
   },
   {
    "input": "Roads, population, terrain",
@@ -56,7 +56,7 @@
    "updated": "v7",
    "filled": "",
    "status": "CHECK",
-   "note": "inputs missing/empty: ['cg3_lag2', 'cg3_lag3', 'cg3_lag4', 'cg3_lag7', 'cg3_lag8', 'cg3_lag9', 'cg3_lag10', 'cg3_lag11', 'cg3_lag12', 'cg3_lag13', 'cg3_lag14']"
+   "note": "inputs missing/empty: ['cg3_lag2', 'cg3_lag3', 'cg3_lag4', 'cg3_lag5', 'cg3_lag6', 'cg3_lag8', 'cg3_lag9', 'cg3_lag10', 'cg3_lag11', 'cg3_lag12', 'cg3_lag13', 'cg3_lag14']"
   }
  ]
 }
