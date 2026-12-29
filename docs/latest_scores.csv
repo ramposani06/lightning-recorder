@@ -1,1 +1,10 @@
 LAT,LON,province,region,prob,lightning_24h_pixels,lightning_history_days,flag_north,flag_short_history,flag_missing_inputs,asof_utc,model_version,lightning_scale_mode
+48.2,-67.6,QC,East,0.0001219694463053759,1.0,2,False,True,False,2026-12-29T12:30Z,v7,fixed 0.35
+48.2,-67.5,QC,East,0.00017719083259774566,1.0,2,False,True,False,2026-12-29T12:30Z,v7,fixed 0.35
+48.2,-67.4,QC,East,0.000149068138410205,1.0,2,False,True,False,2026-12-29T12:30Z,v7,fixed 0.35
+48.3,-67.6,QC,East,0.00016796700606492082,1.0,2,False,True,False,2026-12-29T12:30Z,v7,fixed 0.35
+48.3,-67.5,QC,East,0.00015945903410948496,1.0,2,False,True,False,2026-12-29T12:30Z,v7,fixed 0.35
+48.3,-67.4,QC,East,0.0001209623867583539,1.0,2,False,True,False,2026-12-29T12:30Z,v7,fixed 0.35
+48.4,-67.6,QC,East,0.00013643923411856159,1.0,2,False,True,False,2026-12-29T12:30Z,v7,fixed 0.35
+48.4,-67.5,QC,East,0.00013840567350295192,1.0,2,False,True,False,2026-12-29T12:30Z,v7,fixed 0.35
+48.4,-67.4,QC,East,8.946899615408368e-05,1.0,2,False,True,False,2026-12-29T12:30Z,v7,fixed 0.35
