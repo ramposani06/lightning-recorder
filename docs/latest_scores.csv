@@ -1,6 +1,1 @@
 LAT,LON,province,region,prob,lightning_24h_pixels,lightning_history_days,flag_north,flag_short_history,flag_missing_inputs,asof_utc,model_version,lightning_scale_mode
-50.1,-127.8,BC,West,2.4709850468515033e-05,4.0,5,False,True,False,2027-01-01T11:10Z,v7,fixed 0.35
-50.2,-127.8,BC,West,5.769529774860755e-05,4.0,5,False,True,False,2027-01-01T11:10Z,v7,fixed 0.35
-50.2,-127.7,BC,West,0.0006955840199270897,4.0,5,False,True,False,2027-01-01T11:10Z,v7,fixed 0.35
-50.3,-127.8,BC,West,2.8833762489859588e-05,2.0,5,False,True,False,2027-01-01T11:10Z,v7,fixed 0.35
-50.3,-127.7,BC,West,7.034400303788727e-05,2.0,5,False,True,False,2027-01-01T11:10Z,v7,fixed 0.35
